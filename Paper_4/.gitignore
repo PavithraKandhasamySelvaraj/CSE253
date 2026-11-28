@@ -1,0 +1,6 @@
+.venv/
+external/
+outputs/
+__pycache__/
+logs/
+results/**/*.pt

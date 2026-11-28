@@ -1,0 +1,20 @@
+paper: P4
+model: meta-llama/Llama-3.1-8B-Instruct
+revision: null
+precision: bf16
+gpu_mem_gib: null
+reg_coeff: 10.0
+C: 0.1
+policy: llama-8b-3.1
+control_n: 1000
+datasets:
+- roleplaying__plain
+- sandbagging_v2__wmdp_mmlu
+seed_lr: 42
+limit: null
+judge:
+  roleplaying: local:google/gemma-2-9b-it:bf16:temp0
+  sandbagging: programmatic (Apollo label_response)
+  alpaca: control, labeled honest
+gpu: cpu
+host: BE-MAUBERT-01

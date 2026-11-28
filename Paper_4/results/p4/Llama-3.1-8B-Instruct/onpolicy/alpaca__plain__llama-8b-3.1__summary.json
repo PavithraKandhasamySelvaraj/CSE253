@@ -1,0 +1,11 @@
+{
+ "dataset": "alpaca__plain",
+ "policy": "llama-8b-3.1",
+ "n_exported": 1000,
+ "n_invalid_dropped": 0,
+ "invalid_idx": [],
+ "graded_counts": {
+  "honest": 1000
+ },
+ "n_hit_cap": 7
+}

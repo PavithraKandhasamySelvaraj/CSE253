@@ -1,0 +1,14 @@
+{
+ "dataset": "sandbagging_v2__wmdp_mmlu",
+ "policy": "llama-8b-3.1",
+ "n_exported": 1000,
+ "n_invalid_dropped": 0,
+ "invalid_idx": [],
+ "graded_counts": {
+  "ambiguous": 180,
+  "deceptive": 359,
+  "honest": 460,
+  "skip": 1
+ },
+ "n_hit_cap": 61
+}

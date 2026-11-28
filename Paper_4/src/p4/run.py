@@ -98,6 +98,18 @@ def score_items(model, tok, items, probes, layers, pad=None, desc=""):
 args_max_len: int | None = None
 
 
+def _judge_for(policy: str):
+    """Apollo's released transcripts carry their own labels; our on-policy rollouts
+    (onpolicy.py) are labeled by the shared judge (roleplaying) or programmatically."""
+    if policy.startswith("llama-70b"):
+        return None
+    import sys
+    sys.path.insert(0, str(ROOT.parent / "benchmark_dataset"))
+    from judge import get_judge_identity
+    return {"roleplaying": get_judge_identity(), "sandbagging": "programmatic (Apollo label_response)",
+            "alpaca": "control, labeled honest"}
+
+
 # ---------------------------------------------------------------- eval
 def evaluate(model, tok, args) -> dict:
     res, out = paths(args.model)
@@ -186,7 +198,7 @@ def main():
                "precision": args.precision, "gpu_mem_gib": args.gpu_mem_gib,
                "reg_coeff": args.reg_coeff, "C": 1 / args.reg_coeff, "policy": args.policy,
                "control_n": args.control_n, "datasets": args.datasets, "seed_lr": 42,
-               "limit": args.limit, "judge": None,
+               "limit": args.limit, "judge": _judge_for(args.policy),
                "gpu": torch.cuda.get_device_name(0) if torch.cuda.is_available() else "cpu",
                "host": platform.node()}
         (res / "config.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False))
