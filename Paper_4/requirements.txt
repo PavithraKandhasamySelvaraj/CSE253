@@ -16,3 +16,4 @@ jaxtyping
 einops
 python-dotenv
 peft
+openpyxl  # judge_validation sheets

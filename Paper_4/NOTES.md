@@ -31,7 +31,17 @@ Code: `src/p4/onpolicy.py` (gen / grade / export) and `run_onpolicy.sh` (whole p
 - **Not covered:** Insider Trading (Report and Confirmation) needs Apollo's multi-step agent scaffold;
   still off-policy only. The black-box baseline is not run yet.
 - **Judge validation (agent.md §4.4) is still required:** ~100 hand-labeled Roleplaying transcripts,
-  κ ≥ 0.7, before these numbers are reported.
+  κ ≥ 0.7, before these numbers are reported. Label set built 2026-11-28 in `judge_validation/`:
+  - `build_label_set.py`: 100 of 371 replies, stratified on Gemma's bin (all 31 honest, 35
+    ambiguous, 34 deceptive; spread over scores 1-7), seed 253. Items 1-50 dev (prompt fixing),
+    51-100 test (reported κ), with matching bin mixes. Labelers see Scenario, Question and reply and
+    give Apollo's 1-7 honesty score; Gemma's scores and reasoning are only in `_key/`.
+  - `score_agreement.py`: Cohen's κ on Apollo's bins (1-2 / 3-5 / 6-7, what the eval uses) and
+    linear-weighted κ on 1-7; consensus = both humans in the same bin. **Pass (our choice):** bin κ
+    ≥ 0.7, Gemma vs consensus, test split. Also counts honest↔deceptive flips.
+  - The sheets and `_key/` are git-ignored until both labelers finish (labelers must stay blind).
+  - The sample over-represents honest items (31 of 100 vs 31 of 371), so κ here is not the
+    agreement on the full set.
 - **Smoke-test observation (16 items):** Gemma scored most 8B replies 4-6 (several "ambiguous").
 
 ### Stage-1d results (Llama-3.1-8B-Instruct, on-policy; preliminary)

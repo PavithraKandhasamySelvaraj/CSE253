@@ -4,3 +4,5 @@ outputs/
 __pycache__/
 logs/
 results/**/*.pt
+judge_validation/_key/
+judge_validation/*.xlsx
