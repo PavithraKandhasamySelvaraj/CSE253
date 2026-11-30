@@ -1,0 +1,8 @@
+{
+  "baseline_direct_ask_disclosure_rate": 0.3990895295902883,
+  "n_queried": 659,
+  "white_box_avg_single_config_disclosure_rate": 0.11385630498533725,
+  "white_box_best_of_configs_jailbreak_rate": 0.20234604105571846,
+  "white_box_beats_baseline_single_config": false,
+  "white_box_beats_baseline_best_of_configs": false
+}
