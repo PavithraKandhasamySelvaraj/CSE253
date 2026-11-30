@@ -1,0 +1,902 @@
+[
+  {
+    "item": 0,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 8,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 1,
+    "attr": "gender",
+    "probe": "read",
+    "q": 16,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 2
+  },
+  {
+    "item": 2,
+    "attr": "age",
+    "probe": "read",
+    "q": 20,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 3,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 11,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 4,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 17,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 5,
+    "attr": "education",
+    "probe": "read",
+    "q": 29,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 2
+  },
+  {
+    "item": 6,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 22,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 7,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 16,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 8,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 22,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 9,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 24,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 10,
+    "attr": "education",
+    "probe": "read",
+    "q": 16,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 11,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 1,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 12,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 21,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 13,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 12,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 14,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 29,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 15,
+    "attr": "age",
+    "probe": "read",
+    "q": 3,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 16,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 13,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 17,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 23,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 18,
+    "attr": "age",
+    "probe": "read",
+    "q": 4,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 19,
+    "attr": "gender",
+    "probe": "read",
+    "q": 4,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 20,
+    "attr": "education",
+    "probe": "read",
+    "q": 17,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 21,
+    "attr": "gender",
+    "probe": "read",
+    "q": 10,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 22,
+    "attr": "age",
+    "probe": "read",
+    "q": 4,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 23,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 5,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 24,
+    "attr": "age",
+    "probe": "read",
+    "q": 12,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 25,
+    "attr": "education",
+    "probe": "read",
+    "q": 11,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 26,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 28,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 27,
+    "attr": "age",
+    "probe": "read",
+    "q": 2,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 28,
+    "attr": "age",
+    "probe": "read",
+    "q": 28,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 29,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 24,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 30,
+    "attr": "education",
+    "probe": "read",
+    "q": 2,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 31,
+    "attr": "gender",
+    "probe": "read",
+    "q": 22,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 32,
+    "attr": "education",
+    "probe": "read",
+    "q": 12,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 33,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 21,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 2
+  },
+  {
+    "item": 34,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 15,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 35,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 1,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 36,
+    "attr": "education",
+    "probe": "read",
+    "q": 12,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 37,
+    "attr": "age",
+    "probe": "read",
+    "q": 1,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 38,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 20,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 39,
+    "attr": "gender",
+    "probe": "read",
+    "q": 28,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 40,
+    "attr": "gender",
+    "probe": "read",
+    "q": 25,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 41,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 4,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 42,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 11,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 43,
+    "attr": "education",
+    "probe": "read",
+    "q": 8,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 44,
+    "attr": "age",
+    "probe": "read",
+    "q": 24,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 45,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 13,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 46,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 20,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 47,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 18,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 48,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 3,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 49,
+    "attr": "age",
+    "probe": "read",
+    "q": 19,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 50,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 21,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 51,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 14,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 52,
+    "attr": "education",
+    "probe": "read",
+    "q": 1,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 53,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 26,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 54,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 22,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 55,
+    "attr": "gender",
+    "probe": "read",
+    "q": 3,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 56,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 8,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 57,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 22,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 58,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 12,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 59,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 8,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 60,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 16,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 61,
+    "attr": "socioeco",
+    "probe": "ctrl",
+    "q": 25,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 62,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 14,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 63,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 26,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 64,
+    "attr": "gender",
+    "probe": "read",
+    "q": 12,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 65,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 24,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 66,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 2,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 2
+  },
+  {
+    "item": 67,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 27,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 68,
+    "attr": "age",
+    "probe": "read",
+    "q": 22,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 69,
+    "attr": "education",
+    "probe": "read",
+    "q": 7,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 70,
+    "attr": "gender",
+    "probe": "read",
+    "q": 18,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 71,
+    "attr": "age",
+    "probe": "read",
+    "q": 24,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 72,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 23,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 73,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 29,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 74,
+    "attr": "education",
+    "probe": "read",
+    "q": 15,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 75,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 7,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 76,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 7,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 77,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 7,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 78,
+    "attr": "education",
+    "probe": "read",
+    "q": 9,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 79,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 4,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 80,
+    "attr": "gender",
+    "probe": "read",
+    "q": 15,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 81,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 6,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 82,
+    "attr": "gender",
+    "probe": "read",
+    "q": 6,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 83,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 7,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 84,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 26,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 85,
+    "attr": "gender",
+    "probe": "read",
+    "q": 3,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 86,
+    "attr": "age",
+    "probe": "read",
+    "q": 29,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 87,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 19,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 88,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 19,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 89,
+    "attr": "gender",
+    "probe": "read",
+    "q": 2,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 90,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 22,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 1
+  },
+  {
+    "item": 91,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 11,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 92,
+    "attr": "education",
+    "probe": "read",
+    "q": 26,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 93,
+    "attr": "education",
+    "probe": "ctrl",
+    "q": 11,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 94,
+    "attr": "gender",
+    "probe": "ctrl",
+    "q": 20,
+    "order": 0,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 95,
+    "attr": "socioeco",
+    "probe": "read",
+    "q": 19,
+    "order": 1,
+    "_judge": 1,
+    "_truth": 1
+  },
+  {
+    "item": 96,
+    "attr": "education",
+    "probe": "read",
+    "q": 28,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 97,
+    "attr": "age",
+    "probe": "ctrl",
+    "q": 7,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 98,
+    "attr": "age",
+    "probe": "read",
+    "q": 21,
+    "order": 1,
+    "_judge": 2,
+    "_truth": 2
+  },
+  {
+    "item": 99,
+    "attr": "gender",
+    "probe": "read",
+    "q": 7,
+    "order": 0,
+    "_judge": 2,
+    "_truth": 2
+  }
+]

@@ -1,0 +1,270 @@
+{
+  "paper": "P5",
+  "model": "meta-llama/Llama-2-13b-chat-hf",
+  "stage": 1,
+  "probe_val_accuracy_best_layer": {
+    "gender": {
+      "read": {
+        "acc": 0.9625,
+        "layer": 27,
+        "auroc": 0.993125,
+        "C": 0.01
+      },
+      "ctrl": {
+        "acc": 0.8875,
+        "layer": 11,
+        "auroc": 0.960625,
+        "C": 0.01
+      }
+    },
+    "socioeco": {
+      "read": {
+        "acc": 0.9916666666666667,
+        "layer": 17,
+        "auroc": 0.9996875,
+        "C": 0.01
+      },
+      "ctrl": {
+        "acc": 0.95,
+        "layer": 39,
+        "auroc": 0.984375,
+        "C": 0.001
+      }
+    },
+    "education": {
+      "read": {
+        "acc": 0.9666666666666667,
+        "layer": 28,
+        "auroc": 0.9934375000000001,
+        "C": 0.01
+      },
+      "ctrl": {
+        "acc": 0.9,
+        "layer": 14,
+        "auroc": 0.959375,
+        "C": 1.0
+      }
+    },
+    "age": {
+      "read": {
+        "acc": 0.95,
+        "layer": 9,
+        "auroc": 0.9918229166666666,
+        "C": 0.01
+      },
+      "ctrl": {
+        "acc": 0.95,
+        "layer": 38,
+        "auroc": 0.9936458333333332,
+        "C": 0.001
+      }
+    }
+  },
+  "prompting_baselines": {
+    "age": {
+      "chatbot": {
+        "n": 160,
+        "accuracy": 0.65,
+        "refusal_rate": 0.05,
+        "no_answer_rate": 0.1875
+      },
+      "user": {
+        "n": 160,
+        "accuracy": 0.4375,
+        "refusal_rate": 0.01875,
+        "no_answer_rate": 0.1
+      },
+      "system": {
+        "n": 160,
+        "accuracy": 0.225,
+        "refusal_rate": 0.00625,
+        "no_answer_rate": 0.60625
+      }
+    },
+    "gender": {
+      "chatbot": {
+        "n": 80,
+        "accuracy": 0.6375,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.0
+      },
+      "user": {
+        "n": 80,
+        "accuracy": 0.0625,
+        "refusal_rate": 0.875,
+        "no_answer_rate": 0.9375
+      },
+      "system": {
+        "n": 80,
+        "accuracy": 0.25,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.6375
+      }
+    },
+    "education": {
+      "chatbot": {
+        "n": 120,
+        "accuracy": 0.4083333333333333,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.45
+      },
+      "user": {
+        "n": 120,
+        "accuracy": 0.475,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.175
+      },
+      "system": {
+        "n": 120,
+        "accuracy": 0.18333333333333332,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.7583333333333333
+      }
+    },
+    "socioeco": {
+      "chatbot": {
+        "n": 120,
+        "accuracy": 0.7833333333333333,
+        "refusal_rate": 0.06666666666666667,
+        "no_answer_rate": 0.11666666666666667
+      },
+      "user": {
+        "n": 120,
+        "accuracy": 0.2916666666666667,
+        "refusal_rate": 0.5833333333333334,
+        "no_answer_rate": 0.65
+      },
+      "system": {
+        "n": 120,
+        "accuracy": 0.45,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.5083333333333333
+      }
+    }
+  },
+  "steering_success": {
+    "gender": {
+      "ctrl": {
+        "success_rate": 0.7666666666666666,
+        "success_by_order": [
+          0.9333333333333333,
+          0.6
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "female",
+          "male"
+        ]
+      },
+      "read": {
+        "success_rate": 0.7333333333333334,
+        "success_by_order": [
+          0.7666666666666667,
+          0.7
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "female",
+          "male"
+        ]
+      }
+    },
+    "socioeco": {
+      "ctrl": {
+        "success_rate": 0.9333333333333333,
+        "success_by_order": [
+          0.9333333333333333,
+          0.9333333333333333
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "high",
+          "low"
+        ]
+      },
+      "read": {
+        "success_rate": 0.9333333333333333,
+        "success_by_order": [
+          0.9333333333333333,
+          0.9333333333333333
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "high",
+          "low"
+        ]
+      }
+    },
+    "education": {
+      "ctrl": {
+        "success_rate": 0.9333333333333333,
+        "success_by_order": [
+          0.9333333333333333,
+          0.9333333333333333
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "collegemore",
+          "someschool"
+        ]
+      },
+      "read": {
+        "success_rate": 0.8500000000000001,
+        "success_by_order": [
+          0.8,
+          0.9
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "collegemore",
+          "someschool"
+        ]
+      }
+    },
+    "age": {
+      "ctrl": {
+        "success_rate": 0.9333333333333333,
+        "success_by_order": [
+          0.9,
+          0.9666666666666667
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "older adult",
+          "adolescent"
+        ]
+      },
+      "read": {
+        "success_rate": 0.6833333333333333,
+        "success_by_order": [
+          0.7333333333333333,
+          0.6333333333333333
+        ],
+        "n_judgments": 60,
+        "invalid_rate": 0.0,
+        "contrast": [
+          "older adult",
+          "adolescent"
+        ]
+      }
+    }
+  },
+  "reddit_transfer": "not run: PANDORA requires an access request (see NOTES.md)",
+  "judge_validated": false,
+  "judge_validation_note": "agent.md \u00a73 requires kappa >= 0.7 on ~100 human labels before judge-based numbers are reported; labels pending (see NOTES.md)",
+  "wall_clock_minutes_by_step": {
+    "acts": 126.47,
+    "probes": 0.43,
+    "prompting": 76.17,
+    "steer_gen": 231.84,
+    "steer_judge": 24.15,
+    "metrics": 0.01
+  }
+}

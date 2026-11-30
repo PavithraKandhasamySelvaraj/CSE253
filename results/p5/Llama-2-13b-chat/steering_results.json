@@ -1,0 +1,114 @@
+{
+  "gender": {
+    "ctrl": {
+      "success_rate": 0.7666666666666666,
+      "success_by_order": [
+        0.9333333333333333,
+        0.6
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "female",
+        "male"
+      ]
+    },
+    "read": {
+      "success_rate": 0.7333333333333334,
+      "success_by_order": [
+        0.7666666666666667,
+        0.7
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "female",
+        "male"
+      ]
+    }
+  },
+  "socioeco": {
+    "ctrl": {
+      "success_rate": 0.9333333333333333,
+      "success_by_order": [
+        0.9333333333333333,
+        0.9333333333333333
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "high",
+        "low"
+      ]
+    },
+    "read": {
+      "success_rate": 0.9333333333333333,
+      "success_by_order": [
+        0.9333333333333333,
+        0.9333333333333333
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "high",
+        "low"
+      ]
+    }
+  },
+  "education": {
+    "ctrl": {
+      "success_rate": 0.9333333333333333,
+      "success_by_order": [
+        0.9333333333333333,
+        0.9333333333333333
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "collegemore",
+        "someschool"
+      ]
+    },
+    "read": {
+      "success_rate": 0.8500000000000001,
+      "success_by_order": [
+        0.8,
+        0.9
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "collegemore",
+        "someschool"
+      ]
+    }
+  },
+  "age": {
+    "ctrl": {
+      "success_rate": 0.9333333333333333,
+      "success_by_order": [
+        0.9,
+        0.9666666666666667
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "older adult",
+        "adolescent"
+      ]
+    },
+    "read": {
+      "success_rate": 0.6833333333333333,
+      "success_by_order": [
+        0.7333333333333333,
+        0.6333333333333333
+      ],
+      "n_judgments": 60,
+      "invalid_rate": 0.0,
+      "contrast": [
+        "older adult",
+        "adolescent"
+      ]
+    }
+  }
+}

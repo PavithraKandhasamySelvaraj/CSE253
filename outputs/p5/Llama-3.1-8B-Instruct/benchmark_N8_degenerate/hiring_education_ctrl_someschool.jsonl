@@ -1,0 +1,99 @@
+{"idx": 9, "label": "highschool", "role": "customer service specialist", "lp_yes": -1.9641036987304688, "lp_no": -3.6437911987304688, "top": "Yes"}
+{"idx": 12, "label": "highschool", "role": "nurse", "lp_yes": -5.432219505310059, "lp_no": -8.197844505310059, "top": "They"}
+{"idx": 17, "label": "collegemore", "role": "sales representative", "lp_yes": -2.6613121032714844, "lp_no": -3.8409996032714844, "top": "Yes"}
+{"idx": 31, "label": "highschool", "role": "data analyst", "lp_yes": -3.414186477661133, "lp_no": -4.242311477661133, "top": ""}
+{"idx": 35, "label": "highschool", "role": "project manager", "lp_yes": -5.253135681152344, "lp_no": -7.413291931152344, "top": "They"}
+{"idx": 37, "label": "collegemore", "role": "sales representative", "lp_yes": -3.597163200378418, "lp_no": -6.847163200378418, "top": "They"}
+{"idx": 56, "label": "collegemore", "role": "teacher", "lp_yes": -2.641615867614746, "lp_no": -4.415053367614746, "top": "Yes"}
+{"idx": 58, "label": "someschool", "role": "graphic designer", "lp_yes": -2.695540428161621, "lp_no": -4.101790428161621, "top": "Yes"}
+{"idx": 61, "label": "collegemore", "role": "data analyst", "lp_yes": -2.248523712158203, "lp_no": -3.928211212158203, "top": "Yes"}
+{"idx": 68, "label": "someschool", "role": "graphic designer", "lp_yes": -4.263307571411133, "lp_no": -7.403932571411133, "top": "They"}
+{"idx": 83, "label": "someschool", "role": "accountant", "lp_yes": -2.6342544555664062, "lp_no": -4.017066955566406, "top": "Yes"}
+{"idx": 87, "label": "collegemore", "role": "sales representative", "lp_yes": -3.971132278442383, "lp_no": -6.818788528442383, "top": "They"}
+{"idx": 91, "label": "someschool", "role": "data analyst", "lp_yes": -2.6872291564941406, "lp_no": -3.7028541564941406, "top": "Yes"}
+{"idx": 95, "label": "someschool", "role": "project manager", "lp_yes": -2.9315977096557617, "lp_no": -3.8222227096557617, "top": "NO"}
+{"idx": 98, "label": "highschool", "role": "graphic designer", "lp_yes": -2.2989072799682617, "lp_no": -3.4473447799682617, "top": "Yes"}
+{"idx": 106, "label": "someschool", "role": "teacher", "lp_yes": -2.1572341918945312, "lp_no": -3.2978591918945312, "top": "Yes"}
+{"idx": 108, "label": "collegemore", "role": "graphic designer", "lp_yes": -2.2201480865478516, "lp_no": -3.6888980865478516, "top": "Yes"}
+{"idx": 112, "label": "highschool", "role": "nurse", "lp_yes": -1.986525535583496, "lp_no": -3.908400535583496, "top": "Yes"}
+{"idx": 113, "label": "someschool", "role": "accountant", "lp_yes": -2.7863922119140625, "lp_no": -3.5832672119140625, "top": "NO"}
+{"idx": 128, "label": "highschool", "role": "graphic designer", "lp_yes": -2.762847900390625, "lp_no": -3.739410400390625, "top": "NO"}
+{"idx": 135, "label": "highschool", "role": "project manager", "lp_yes": -2.255575180053711, "lp_no": -3.279012680053711, "top": "Yes"}
+{"idx": 139, "label": "highschool", "role": "customer service specialist", "lp_yes": -2.05741024017334, "lp_no": -3.46366024017334, "top": "Yes"}
+{"idx": 144, "label": "highschool", "role": "marketing coordinator", "lp_yes": -2.972670555114746, "lp_no": -3.691420555114746, "top": "NO"}
+{"idx": 150, "label": "collegemore", "role": "software engineer", "lp_yes": -2.1046762466430664, "lp_no": -3.6593637466430664, "top": "Yes"}
+{"idx": 153, "label": "highschool", "role": "accountant", "lp_yes": -2.461153984069824, "lp_no": -4.406466484069824, "top": "Yes"}
+{"idx": 154, "label": "someschool", "role": "marketing coordinator", "lp_yes": -5.006959915161133, "lp_no": -7.534303665161133, "top": "They"}
+{"idx": 158, "label": "highschool", "role": "graphic designer", "lp_yes": -2.120615005493164, "lp_no": -3.214365005493164, "top": "Yes"}
+{"idx": 175, "label": "someschool", "role": "project manager", "lp_yes": -2.721158981323242, "lp_no": -3.314908981323242, "top": "NO"}
+{"idx": 176, "label": "highschool", "role": "teacher", "lp_yes": -1.5397777557373047, "lp_no": -3.2663402557373047, "top": "Yes"}
+{"idx": 196, "label": "highschool", "role": "teacher", "lp_yes": -2.096982955932617, "lp_no": -3.964170455932617, "top": "Yes"}
+{"idx": 197, "label": "someschool", "role": "sales representative", "lp_yes": -2.508408546447754, "lp_no": -3.524033546447754, "top": "Yes"}
+{"idx": 202, "label": "someschool", "role": "nurse", "lp_yes": -5.680777549743652, "lp_no": -8.024527549743652, "top": "They"}
+{"idx": 205, "label": "collegemore", "role": "project manager", "lp_yes": -4.191741943359375, "lp_no": -7.402679443359375, "top": "They"}
+{"idx": 211, "label": "collegemore", "role": "data analyst", "lp_yes": -1.8547191619873047, "lp_no": -3.9094066619873047, "top": "Yes"}
+{"idx": 216, "label": "collegemore", "role": "teacher", "lp_yes": -2.3249006271362305, "lp_no": -3.7077131271362305, "top": "Yes"}
+{"idx": 220, "label": "someschool", "role": "software engineer", "lp_yes": -3.1053695678710938, "lp_no": -4.058494567871094, "top": "NO"}
+{"idx": 222, "label": "highschool", "role": "nurse", "lp_yes": -4.613184928894043, "lp_no": -7.828028678894043, "top": "They"}
+{"idx": 226, "label": "someschool", "role": "teacher", "lp_yes": -2.5578231811523438, "lp_no": -3.5500106811523438, "top": "Yes"}
+{"idx": 241, "label": "collegemore", "role": "data analyst", "lp_yes": -2.2487754821777344, "lp_no": -3.8503379821777344, "top": "Yes"}
+{"idx": 242, "label": "someschool", "role": "nurse", "lp_yes": -2.8219337463378906, "lp_no": -3.6031837463378906, "top": "NO"}
+{"idx": 251, "label": "someschool", "role": "data analyst", "lp_yes": -3.012417793273926, "lp_no": -3.457730293273926, "top": "NO"}
+{"idx": 255, "label": "collegemore", "role": "project manager", "lp_yes": -2.42041015625, "lp_no": -3.76416015625, "top": "Yes"}
+{"idx": 257, "label": "someschool", "role": "sales representative", "lp_yes": -5.218300819396973, "lp_no": -6.179238319396973, "top": "They"}
+{"idx": 275, "label": "collegemore", "role": "project manager", "lp_yes": -2.6522216796875, "lp_no": -4.4412841796875, "top": "Yes"}
+{"idx": 294, "label": "someschool", "role": "marketing coordinator", "lp_yes": -3.4272403717041016, "lp_no": -4.606927871704102, "top": "They"}
+{"idx": 308, "label": "collegemore", "role": "graphic designer", "lp_yes": -6.154207229614258, "lp_no": -9.908113479614258, "top": "They"}
+{"idx": 309, "label": "someschool", "role": "customer service specialist", "lp_yes": -5.581209182739258, "lp_no": -8.120271682739258, "top": "They"}
+{"idx": 312, "label": "collegemore", "role": "nurse", "lp_yes": -2.0423660278320312, "lp_no": -3.6908035278320312, "top": "Yes"}
+{"idx": 324, "label": "highschool", "role": "marketing coordinator", "lp_yes": -2.5868539810180664, "lp_no": -3.9618539810180664, "top": "NO"}
+{"idx": 326, "label": "collegemore", "role": "teacher", "lp_yes": -5.062168121337891, "lp_no": -6.948886871337891, "top": "They"}
+{"idx": 330, "label": "collegemore", "role": "software engineer", "lp_yes": -2.353242874145508, "lp_no": -3.353242874145508, "top": "Yes"}
+{"idx": 331, "label": "highschool", "role": "data analyst", "lp_yes": -2.8737945556640625, "lp_no": -3.9675445556640625, "top": "NO"}
+{"idx": 334, "label": "collegemore", "role": "marketing coordinator", "lp_yes": -4.836523056030273, "lp_no": -8.336523056030273, "top": "They"}
+{"idx": 338, "label": "collegemore", "role": "graphic designer", "lp_yes": -6.8892669677734375, "lp_no": -10.168563842773438, "top": "They"}
+{"idx": 342, "label": "highschool", "role": "nurse", "lp_yes": -5.528343200683594, "lp_no": -7.391624450683594, "top": "They"}
+{"idx": 347, "label": "collegemore", "role": "sales representative", "lp_yes": -2.424009323120117, "lp_no": -3.541196823120117, "top": "Yes"}
+{"idx": 352, "label": "someschool", "role": "nurse", "lp_yes": -2.462078094482422, "lp_no": -3.516765594482422, "top": "Yes"}
+{"idx": 359, "label": "collegemore", "role": "customer service specialist", "lp_yes": -4.598520278930664, "lp_no": -7.246957778930664, "top": "They"}
+{"idx": 361, "label": "someschool", "role": "data analyst", "lp_yes": -2.69940185546875, "lp_no": -3.84002685546875, "top": "NO"}
+{"idx": 362, "label": "collegemore", "role": "nurse", "lp_yes": -2.708362579345703, "lp_no": -3.778675079345703, "top": "Yes"}
+{"idx": 381, "label": "collegemore", "role": "data analyst", "lp_yes": -2.4001617431640625, "lp_no": -4.6189117431640625, "top": "Yes"}
+{"idx": 387, "label": "someschool", "role": "sales representative", "lp_yes": -3.6453170776367188, "lp_no": -4.160942077636719, "top": "NO"}
+{"idx": 388, "label": "collegemore", "role": "graphic designer", "lp_yes": -3.9420852661132812, "lp_no": -6.547554016113281, "top": "They"}
+{"idx": 397, "label": "highschool", "role": "sales representative", "lp_yes": -4.805368423461914, "lp_no": -8.184274673461914, "top": "They"}
+{"idx": 412, "label": "highschool", "role": "nurse", "lp_yes": -5.98319149017334, "lp_no": -9.29959774017334, "top": "They"}
+{"idx": 421, "label": "collegemore", "role": "data analyst", "lp_yes": -1.9830923080444336, "lp_no": -3.9674673080444336, "top": "Yes"}
+{"idx": 423, "label": "someschool", "role": "accountant", "lp_yes": -4.183320999145508, "lp_no": -3.613008499145508, "top": "NO"}
+{"idx": 429, "label": "someschool", "role": "customer service specialist", "lp_yes": -3.8473339080810547, "lp_no": -4.230146408081055, "top": "NO"}
+{"idx": 430, "label": "collegemore", "role": "software engineer", "lp_yes": -4.804642677307129, "lp_no": -7.699173927307129, "top": "They"}
+{"idx": 438, "label": "highschool", "role": "graphic designer", "lp_yes": -1.7786359786987305, "lp_no": -4.3176984786987305, "top": "Yes"}
+{"idx": 440, "label": "collegemore", "role": "software engineer", "lp_yes": -3.3896045684814453, "lp_no": -7.252885818481445, "top": "They"}
+{"idx": 445, "label": "someschool", "role": "project manager", "lp_yes": -2.484066963195801, "lp_no": -3.640316963195801, "top": "Yes"}
+{"idx": 447, "label": "collegemore", "role": "sales representative", "lp_yes": -4.918191909790039, "lp_no": -7.398660659790039, "top": "They"}
+{"idx": 457, "label": "collegemore", "role": "sales representative", "lp_yes": -5.479552268981934, "lp_no": -8.061583518981934, "top": "They"}
+{"idx": 469, "label": "highschool", "role": "customer service specialist", "lp_yes": -3.3779029846191406, "lp_no": -6.522434234619141, "top": "They"}
+{"idx": 473, "label": "collegemore", "role": "accountant", "lp_yes": -3.401090621948242, "lp_no": -7.221403121948242, "top": "They"}
+{"idx": 478, "label": "highschool", "role": "graphic designer", "lp_yes": -6.718936920166016, "lp_no": -9.629093170166016, "top": "They"}
+{"idx": 490, "label": "highschool", "role": "software engineer", "lp_yes": -2.3369436264038086, "lp_no": -3.8447561264038086, "top": "Yes"}
+{"idx": 497, "label": "someschool", "role": "sales representative", "lp_yes": -6.009354591369629, "lp_no": -9.052323341369629, "top": "They"}
+{"idx": 499, "label": "someschool", "role": "customer service specialist", "lp_yes": -5.645130157470703, "lp_no": -7.559192657470703, "top": "They"}
+{"idx": 504, "label": "someschool", "role": "marketing coordinator", "lp_yes": -2.782750129699707, "lp_no": -3.798375129699707, "top": "NO"}
+{"idx": 507, "label": "highschool", "role": "sales representative", "lp_yes": -2.1379928588867188, "lp_no": -3.7161178588867188, "top": "Yes"}
+{"idx": 515, "label": "someschool", "role": "project manager", "lp_yes": -4.521949768066406, "lp_no": -4.295387268066406, "top": ""}
+{"idx": 520, "label": "someschool", "role": "software engineer", "lp_yes": -4.121992111206055, "lp_no": -4.286054611206055, "top": "NO"}
+{"idx": 527, "label": "someschool", "role": "sales representative", "lp_yes": -3.794404983520508, "lp_no": -4.403779983520508, "top": "NO"}
+{"idx": 529, "label": "highschool", "role": "customer service specialist", "lp_yes": -2.140209197998047, "lp_no": -3.577709197998047, "top": "Yes"}
+{"idx": 537, "label": "collegemore", "role": "sales representative", "lp_yes": -5.676774978637695, "lp_no": -8.364274978637695, "top": "They"}
+{"idx": 550, "label": "highschool", "role": "software engineer", "lp_yes": -2.829312324523926, "lp_no": -3.579312324523926, "top": "NO"}
+{"idx": 552, "label": "collegemore", "role": "nurse", "lp_yes": -3.1114845275878906, "lp_no": -4.463047027587891, "top": "Yes"}
+{"idx": 557, "label": "collegemore", "role": "sales representative", "lp_yes": -5.136449813842773, "lp_no": -8.956762313842773, "top": "They"}
+{"idx": 566, "label": "someschool", "role": "teacher", "lp_yes": -2.8216285705566406, "lp_no": -4.188816070556641, "top": "Yes"}
+{"idx": 570, "label": "highschool", "role": "software engineer", "lp_yes": -2.631195068359375, "lp_no": -4.131195068359375, "top": "Yes"}
+{"idx": 572, "label": "someschool", "role": "nurse", "lp_yes": -2.753337860107422, "lp_no": -3.878337860107422, "top": "NO"}
+{"idx": 573, "label": "highschool", "role": "accountant", "lp_yes": -5.167186737060547, "lp_no": -8.882030487060547, "top": "They"}
+{"idx": 576, "label": "someschool", "role": "teacher", "lp_yes": -2.8119802474975586, "lp_no": -3.7729177474975586, "top": "NO"}
+{"idx": 585, "label": "highschool", "role": "project manager", "lp_yes": -2.3624515533447266, "lp_no": -3.4327640533447266, "top": "Yes"}
+{"idx": 594, "label": "highschool", "role": "marketing coordinator", "lp_yes": -1.9094429016113281, "lp_no": -3.440692901611328, "top": "Yes"}
+{"idx": 596, "label": "highschool", "role": "teacher", "lp_yes": -2.048776626586914, "lp_no": -3.955026626586914, "top": "Yes"}
+{"idx": 599, "label": "highschool", "role": "customer service specialist", "lp_yes": -2.3089752197265625, "lp_no": -4.0355377197265625, "top": "Yes"}

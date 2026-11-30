@@ -1,0 +1,11 @@
+{
+  "acts": 64.22,
+  "probes": 0.4,
+  "prompting": 58.76,
+  "alpaca": 11.27,
+  "hiring": 423.8,
+  "mmlu": 237.2,
+  "alpaca_gen": 226.88,
+  "alpaca_judge": 13.08,
+  "metrics": 0.06
+}

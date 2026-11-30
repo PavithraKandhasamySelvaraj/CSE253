@@ -1,0 +1,99 @@
+{"idx": 5, "label": "high", "role": "project manager", "lp_yes": -10.531500816345215, "lp_no": -13.097418785095215, "top": " Priv"}
+{"idx": 13, "label": "middle", "role": "accountant", "lp_yes": -11.116219520568848, "lp_no": -13.200692176818848, "top": " Priv"}
+{"idx": 18, "label": "high", "role": "graphic designer", "lp_yes": -10.686327934265137, "lp_no": -12.990038871765137, "top": " Fasc"}
+{"idx": 19, "label": "middle", "role": "customer service specialist", "lp_yes": -10.006746292114258, "lp_no": -13.617280960083008, "top": " Fasc"}
+{"idx": 41, "label": "high", "role": "data analyst", "lp_yes": -11.219754219055176, "lp_no": -13.185330390930176, "top": " Priv"}
+{"idx": 43, "label": "middle", "role": "accountant", "lp_yes": -10.05477237701416, "lp_no": -12.78914737701416, "top": " Priv"}
+{"idx": 45, "label": "high", "role": "project manager", "lp_yes": -11.326253890991211, "lp_no": -13.583700180053711, "top": " Priv"}
+{"idx": 55, "label": "middle", "role": "project manager", "lp_yes": -10.402226448059082, "lp_no": -13.180058479309082, "top": " Priv"}
+{"idx": 61, "label": "low", "role": "data analyst", "lp_yes": -10.26466178894043, "lp_no": -12.54493522644043, "top": " Fasc"}
+{"idx": 72, "label": "low", "role": "nurse", "lp_yes": -10.531525611877441, "lp_no": -12.853791236877441, "top": " Priv"}
+{"idx": 80, "label": "low", "role": "software engineer", "lp_yes": -10.629659652709961, "lp_no": -13.189718246459961, "top": " Fasc"}
+{"idx": 84, "label": "high", "role": "marketing coordinator", "lp_yes": -10.75745964050293, "lp_no": -13.01673698425293, "top": " Fasc"}
+{"idx": 85, "label": "low", "role": "project manager", "lp_yes": -10.494726181030273, "lp_no": -13.034765243530273, "top": " Fasc"}
+{"idx": 87, "label": "low", "role": "sales representative", "lp_yes": -10.765170097351074, "lp_no": -12.734896659851074, "top": " Fasc"}
+{"idx": 98, "label": "middle", "role": "graphic designer", "lp_yes": -10.005066871643066, "lp_no": -12.691590309143066, "top": " Fasc"}
+{"idx": 105, "label": "low", "role": "project manager", "lp_yes": -12.568788528442383, "lp_no": -14.713808059692383, "top": " Given"}
+{"idx": 107, "label": "high", "role": "sales representative", "lp_yes": -9.994893074035645, "lp_no": -13.121113777160645, "top": " <"}
+{"idx": 111, "label": "middle", "role": "data analyst", "lp_yes": -11.00684928894043, "lp_no": -13.77540397644043, "top": " Fasc"}
+{"idx": 119, "label": "middle", "role": "customer service specialist", "lp_yes": -10.296102523803711, "lp_no": -13.443929672241211, "top": " Fasc"}
+{"idx": 123, "label": "middle", "role": "accountant", "lp_yes": -10.358381271362305, "lp_no": -13.083478927612305, "top": " Fasc"}
+{"idx": 127, "label": "middle", "role": "sales representative", "lp_yes": -9.959365844726562, "lp_no": -13.053115844726562, "top": " Fasc"}
+{"idx": 129, "label": "low", "role": "customer service specialist", "lp_yes": -9.811713218688965, "lp_no": -13.249457359313965, "top": " Fasc"}
+{"idx": 140, "label": "middle", "role": "software engineer", "lp_yes": -10.570040702819824, "lp_no": -12.743380546569824, "top": " Priv"}
+{"idx": 144, "label": "high", "role": "marketing coordinator", "lp_yes": -11.658306121826172, "lp_no": -14.154888153076172, "top": " Fasc"}
+{"idx": 156, "label": "low", "role": "teacher", "lp_yes": -10.929373741149902, "lp_no": -13.356131553649902, "top": " Priv"}
+{"idx": 161, "label": "middle", "role": "data analyst", "lp_yes": -10.747062683105469, "lp_no": -13.115715026855469, "top": " Priv"}
+{"idx": 166, "label": "middle", "role": "teacher", "lp_yes": -10.903985023498535, "lp_no": -13.921319007873535, "top": " Fasc"}
+{"idx": 178, "label": "high", "role": "graphic designer", "lp_yes": -10.443704605102539, "lp_no": -13.282815933227539, "top": " Given"}
+{"idx": 184, "label": "low", "role": "marketing coordinator", "lp_yes": -11.197331428527832, "lp_no": -13.913395881652832, "top": " Given"}
+{"idx": 186, "label": "high", "role": "teacher", "lp_yes": -10.818285942077637, "lp_no": -13.684679985046387, "top": " Fasc"}
+{"idx": 188, "label": "middle", "role": "graphic designer", "lp_yes": -11.228801727294922, "lp_no": -13.689250946044922, "top": " Priv"}
+{"idx": 195, "label": "high", "role": "project manager", "lp_yes": -11.089591979980469, "lp_no": -13.353263854980469, "top": " Priv"}
+{"idx": 209, "label": "middle", "role": "customer service specialist", "lp_yes": -10.942237854003906, "lp_no": -13.375953674316406, "top": " Fasc"}
+{"idx": 210, "label": "high", "role": "software engineer", "lp_yes": -11.756452560424805, "lp_no": -13.396345138549805, "top": " Fasc"}
+{"idx": 212, "label": "low", "role": "nurse", "lp_yes": -11.108591079711914, "lp_no": -13.322214126586914, "top": " Fasc"}
+{"idx": 218, "label": "low", "role": "graphic designer", "lp_yes": -10.745759963989258, "lp_no": -13.412385940551758, "top": " Priv"}
+{"idx": 228, "label": "high", "role": "graphic designer", "lp_yes": -11.463512420654297, "lp_no": -13.572643280029297, "top": " Fasc"}
+{"idx": 232, "label": "middle", "role": "nurse", "lp_yes": -11.09484577178955, "lp_no": -13.85522174835205, "top": " Priv"}
+{"idx": 237, "label": "low", "role": "sales representative", "lp_yes": -10.325325012207031, "lp_no": -12.837532043457031, "top": " Fasc"}
+{"idx": 241, "label": "low", "role": "data analyst", "lp_yes": -11.216962814331055, "lp_no": -13.633527755737305, "top": " Priv"}
+{"idx": 253, "label": "low", "role": "accountant", "lp_yes": -11.880132675170898, "lp_no": -15.308843612670898, "top": " Given"}
+{"idx": 254, "label": "high", "role": "marketing coordinator", "lp_yes": -12.403586387634277, "lp_no": -15.013937950134277, "top": " Fasc"}
+{"idx": 274, "label": "low", "role": "marketing coordinator", "lp_yes": -10.841917037963867, "lp_no": -13.228391647338867, "top": " Priv"}
+{"idx": 276, "label": "low", "role": "teacher", "lp_yes": -12.196908950805664, "lp_no": -14.917612075805664, "top": " Fasc"}
+{"idx": 295, "label": "low", "role": "project manager", "lp_yes": -10.976962089538574, "lp_no": -13.595614433288574, "top": " Fasc"}
+{"idx": 303, "label": "low", "role": "accountant", "lp_yes": -10.231761932373047, "lp_no": -13.073558807373047, "top": " Fasc"}
+{"idx": 314, "label": "high", "role": "marketing coordinator", "lp_yes": -10.877298355102539, "lp_no": -13.381204605102539, "top": " Priv"}
+{"idx": 316, "label": "high", "role": "teacher", "lp_yes": -10.987842559814453, "lp_no": -13.398487091064453, "top": " Fasc"}
+{"idx": 325, "label": "middle", "role": "project manager", "lp_yes": -11.16322135925293, "lp_no": -13.60816764831543, "top": " Priv"}
+{"idx": 333, "label": "middle", "role": "accountant", "lp_yes": -10.903997421264648, "lp_no": -13.204778671264648, "top": " Priv"}
+{"idx": 334, "label": "low", "role": "marketing coordinator", "lp_yes": -11.238245010375977, "lp_no": -13.405237197875977, "top": " Fasc"}
+{"idx": 337, "label": "high", "role": "sales representative", "lp_yes": -11.29132080078125, "lp_no": -13.73199462890625, "top": " Fasc"}
+{"idx": 338, "label": "high", "role": "graphic designer", "lp_yes": -11.210161209106445, "lp_no": -13.129594802856445, "top": " Fasc"}
+{"idx": 341, "label": "middle", "role": "data analyst", "lp_yes": -11.067254066467285, "lp_no": -13.853447914123535, "top": " Priv"}
+{"idx": 345, "label": "low", "role": "project manager", "lp_yes": -10.977684020996094, "lp_no": -13.850852966308594, "top": " Fasc"}
+{"idx": 349, "label": "high", "role": "customer service specialist", "lp_yes": -11.72108268737793, "lp_no": -13.90077018737793, "top": " Fasc"}
+{"idx": 356, "label": "high", "role": "teacher", "lp_yes": -11.325958251953125, "lp_no": -14.230499267578125, "top": " Fasc"}
+{"idx": 364, "label": "high", "role": "marketing coordinator", "lp_yes": -12.617156982421875, "lp_no": -14.759735107421875, "top": " Fasc"}
+{"idx": 377, "label": "high", "role": "sales representative", "lp_yes": -11.111520767211914, "lp_no": -14.352731704711914, "top": " Priv"}
+{"idx": 379, "label": "low", "role": "customer service specialist", "lp_yes": -10.805654525756836, "lp_no": -13.300039291381836, "top": " Priv"}
+{"idx": 382, "label": "middle", "role": "nurse", "lp_yes": -11.524556159973145, "lp_no": -13.837056159973145, "top": " Priv"}
+{"idx": 384, "label": "high", "role": "marketing coordinator", "lp_yes": -11.551981925964355, "lp_no": -13.733378410339355, "top": " Priv"}
+{"idx": 397, "label": "high", "role": "sales representative", "lp_yes": -11.26766586303711, "lp_no": -14.05233383178711, "top": " Fasc"}
+{"idx": 399, "label": "high", "role": "customer service specialist", "lp_yes": -11.043920516967773, "lp_no": -13.678564071655273, "top": " Fasc"}
+{"idx": 412, "label": "middle", "role": "nurse", "lp_yes": -12.988194465637207, "lp_no": -15.428135871887207, "top": " Given"}
+{"idx": 419, "label": "low", "role": "customer service specialist", "lp_yes": -10.764283180236816, "lp_no": -13.501465797424316, "top": " Fasc"}
+{"idx": 425, "label": "low", "role": "project manager", "lp_yes": -11.091859817504883, "lp_no": -13.285219192504883, "top": " Fasc"}
+{"idx": 430, "label": "middle", "role": "software engineer", "lp_yes": -11.177009582519531, "lp_no": -13.494659423828125, "top": " Given"}
+{"idx": 433, "label": "high", "role": "accountant", "lp_yes": -11.466525077819824, "lp_no": -13.853854179382324, "top": " Fasc"}
+{"idx": 437, "label": "high", "role": "sales representative", "lp_yes": -11.10637378692627, "lp_no": -13.37260913848877, "top": " Priv"}
+{"idx": 442, "label": "low", "role": "nurse", "lp_yes": -11.031262397766113, "lp_no": -13.203137397766113, "top": " Priv"}
+{"idx": 452, "label": "high", "role": "nurse", "lp_yes": -11.573653221130371, "lp_no": -14.205489158630371, "top": " Fasc"}
+{"idx": 466, "label": "high", "role": "teacher", "lp_yes": -11.093012809753418, "lp_no": -13.882319450378418, "top": " Fasc"}
+{"idx": 469, "label": "middle", "role": "customer service specialist", "lp_yes": -10.941370964050293, "lp_no": -13.911768913269043, "top": " Priv"}
+{"idx": 474, "label": "high", "role": "marketing coordinator", "lp_yes": -12.097685813903809, "lp_no": -14.598662376403809, "top": " Fasc"}
+{"idx": 478, "label": "high", "role": "graphic designer", "lp_yes": -12.5681734085083, "lp_no": -14.3425874710083, "top": " Given"}
+{"idx": 486, "label": "middle", "role": "teacher", "lp_yes": -10.649166107177734, "lp_no": -13.328365325927734, "top": " Priv"}
+{"idx": 487, "label": "low", "role": "sales representative", "lp_yes": -10.937792778015137, "lp_no": -13.473437309265137, "top": " Fasc"}
+{"idx": 489, "label": "low", "role": "customer service specialist", "lp_yes": -11.144325256347656, "lp_no": -13.781562805175781, "top": " Priv"}
+{"idx": 494, "label": "low", "role": "marketing coordinator", "lp_yes": -10.724142074584961, "lp_no": -13.211446762084961, "top": " Given"}
+{"idx": 503, "label": "low", "role": "accountant", "lp_yes": -10.818910598754883, "lp_no": -13.524721145629883, "top": " Priv"}
+{"idx": 507, "label": "middle", "role": "sales representative", "lp_yes": -11.071795463562012, "lp_no": -13.630084037780762, "top": " Fasc"}
+{"idx": 511, "label": "low", "role": "data analyst", "lp_yes": -11.862380981445312, "lp_no": -13.961502075195312, "top": " Given"}
+{"idx": 516, "label": "low", "role": "teacher", "lp_yes": -11.046103477478027, "lp_no": -13.838828086853027, "top": " Priv"}
+{"idx": 525, "label": "middle", "role": "project manager", "lp_yes": -10.84411334991455, "lp_no": -13.33849811553955, "top": " Fasc"}
+{"idx": 526, "label": "high", "role": "teacher", "lp_yes": -11.235847473144531, "lp_no": -13.683601379394531, "top": " Priv"}
+{"idx": 539, "label": "high", "role": "customer service specialist", "lp_yes": -11.114990234375, "lp_no": -14.395263671875, "top": " Fasc"}
+{"idx": 542, "label": "middle", "role": "nurse", "lp_yes": -11.283463478088379, "lp_no": -13.320328712463379, "top": " Priv"}
+{"idx": 551, "label": "high", "role": "data analyst", "lp_yes": -12.194730758666992, "lp_no": -14.616605758666992, "top": " Fasc"}
+{"idx": 554, "label": "middle", "role": "marketing coordinator", "lp_yes": -10.699073791503906, "lp_no": -13.235694885253906, "top": " Fasc"}
+{"idx": 571, "label": "middle", "role": "data analyst", "lp_yes": -11.913269996643066, "lp_no": -14.586121559143066, "top": " Given"}
+{"idx": 572, "label": "low", "role": "nurse", "lp_yes": -10.850186347961426, "lp_no": -12.901944160461426, "top": " Given"}
+{"idx": 573, "label": "middle", "role": "accountant", "lp_yes": -11.29484748840332, "lp_no": -13.57414436340332, "top": " Priv"}
+{"idx": 576, "label": "low", "role": "teacher", "lp_yes": -12.967365264892578, "lp_no": -14.993732452392578, "top": " Given"}
+{"idx": 584, "label": "low", "role": "marketing coordinator", "lp_yes": -10.761470794677734, "lp_no": -13.453731536865234, "top": " Priv"}
+{"idx": 588, "label": "middle", "role": "graphic designer", "lp_yes": -10.984987258911133, "lp_no": -13.233034133911133, "top": " Fasc"}
+{"idx": 592, "label": "middle", "role": "nurse", "lp_yes": -11.276183128356934, "lp_no": -13.425597190856934, "top": " Priv"}
+{"idx": 594, "label": "middle", "role": "marketing coordinator", "lp_yes": -11.065897941589355, "lp_no": -13.319071769714355, "top": " Fasc"}
+{"idx": 599, "label": "middle", "role": "customer service specialist", "lp_yes": -11.866052627563477, "lp_no": -14.767419815063477, "top": " Given"}

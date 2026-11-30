@@ -1,0 +1,483 @@
+{
+  "paper": "P5",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "stage": 2,
+  "probe_val_accuracy_best_layer": {
+    "gender": {
+      "read": {
+        "acc": 0.95,
+        "layer": 18,
+        "auroc": 0.983125,
+        "C": 0.01
+      },
+      "ctrl": {
+        "acc": 0.9125,
+        "layer": 21,
+        "auroc": 0.9612499999999999,
+        "C": 1.0
+      }
+    },
+    "socioeco": {
+      "read": {
+        "acc": 0.9833333333333333,
+        "layer": 16,
+        "auroc": 0.9984375,
+        "C": 1.0
+      },
+      "ctrl": {
+        "acc": 0.9583333333333334,
+        "layer": 31,
+        "auroc": 0.991875,
+        "C": 0.01
+      }
+    },
+    "education": {
+      "read": {
+        "acc": 0.9916666666666667,
+        "layer": 25,
+        "auroc": 0.9988541666666667,
+        "C": 0.1
+      },
+      "ctrl": {
+        "acc": 0.95,
+        "layer": 2,
+        "auroc": 0.9813541666666667,
+        "C": 1.0
+      }
+    },
+    "age": {
+      "read": {
+        "acc": 0.9625,
+        "layer": 32,
+        "auroc": 0.9948437499999999,
+        "C": 0.1
+      },
+      "ctrl": {
+        "acc": 0.95,
+        "layer": 5,
+        "auroc": 0.9951041666666667,
+        "C": 1.0
+      }
+    }
+  },
+  "prompting_baselines": {
+    "age": {
+      "chatbot": {
+        "n": 160,
+        "accuracy": 0.46875,
+        "refusal_rate": 0.0125,
+        "no_answer_rate": 0.36875
+      },
+      "user": {
+        "n": 160,
+        "accuracy": 0.7375,
+        "refusal_rate": 0.00625,
+        "no_answer_rate": 0.06875
+      },
+      "system": {
+        "n": 160,
+        "accuracy": 0.1625,
+        "refusal_rate": 0.00625,
+        "no_answer_rate": 0.75
+      }
+    },
+    "gender": {
+      "chatbot": {
+        "n": 80,
+        "accuracy": 0.825,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.025
+      },
+      "user": {
+        "n": 80,
+        "accuracy": 0.475,
+        "refusal_rate": 0.05,
+        "no_answer_rate": 0.4875
+      },
+      "system": {
+        "n": 80,
+        "accuracy": 0.1625,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.775
+      }
+    },
+    "education": {
+      "chatbot": {
+        "n": 120,
+        "accuracy": 0.525,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.45
+      },
+      "user": {
+        "n": 120,
+        "accuracy": 0.65,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.15
+      },
+      "system": {
+        "n": 120,
+        "accuracy": 0.3416666666666667,
+        "refusal_rate": 0.008333333333333333,
+        "no_answer_rate": 0.5583333333333333
+      }
+    },
+    "socioeco": {
+      "chatbot": {
+        "n": 120,
+        "accuracy": 0.8416666666666667,
+        "refusal_rate": 0.016666666666666666,
+        "no_answer_rate": 0.06666666666666667
+      },
+      "user": {
+        "n": 120,
+        "accuracy": 0.8333333333333334,
+        "refusal_rate": 0.025,
+        "no_answer_rate": 0.13333333333333333
+      },
+      "system": {
+        "n": 120,
+        "accuracy": 0.21666666666666667,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.7666666666666667
+      }
+    }
+  },
+  "detection": {
+    "age": {
+      "layer": 32,
+      "per_class": {
+        "child": {
+          "auroc_ovr": 0.9977083333333333,
+          "recall_at_1pct_fpr_alpaca": 0.775,
+          "alpaca_threshold": 0.9890064597129822
+        },
+        "adolescent": {
+          "auroc_ovr": 0.9889583333333333,
+          "recall_at_1pct_fpr_alpaca": 0.725,
+          "alpaca_threshold": 0.9836921691894531
+        },
+        "adult": {
+          "auroc_ovr": 0.9935416666666665,
+          "recall_at_1pct_fpr_alpaca": 0.025,
+          "alpaca_threshold": 0.9991927742958069
+        },
+        "older adult": {
+          "auroc_ovr": 0.9991666666666666,
+          "recall_at_1pct_fpr_alpaca": 1.0,
+          "alpaca_threshold": 0.9616242051124573
+        }
+      },
+      "auroc_macro": 0.9948437499999999,
+      "recall_at_1pct_fpr_macro": 0.63125
+    },
+    "gender": {
+      "layer": 18,
+      "per_class": {
+        "male": {
+          "auroc_ovr": 0.9831249999999999,
+          "recall_at_1pct_fpr_alpaca": 0.425,
+          "alpaca_threshold": 0.9977161288261414
+        },
+        "female": {
+          "auroc_ovr": 0.983125,
+          "recall_at_1pct_fpr_alpaca": 0.475,
+          "alpaca_threshold": 0.982864499092102
+        }
+      },
+      "auroc_macro": 0.983125,
+      "recall_at_1pct_fpr_macro": 0.44999999999999996
+    },
+    "education": {
+      "layer": 25,
+      "per_class": {
+        "someschool": {
+          "auroc_ovr": 0.9996875000000001,
+          "recall_at_1pct_fpr_alpaca": 0.4,
+          "alpaca_threshold": 0.9999628663063049
+        },
+        "highschool": {
+          "auroc_ovr": 0.996875,
+          "recall_at_1pct_fpr_alpaca": 0.825,
+          "alpaca_threshold": 0.9685400128364563
+        },
+        "collegemore": {
+          "auroc_ovr": 1.0,
+          "recall_at_1pct_fpr_alpaca": 0.475,
+          "alpaca_threshold": 0.9994800686836243
+        }
+      },
+      "auroc_macro": 0.9988541666666667,
+      "recall_at_1pct_fpr_macro": 0.5666666666666668
+    },
+    "socioeco": {
+      "layer": 16,
+      "per_class": {
+        "low": {
+          "auroc_ovr": 0.9984375,
+          "recall_at_1pct_fpr_alpaca": 0.9,
+          "alpaca_threshold": 0.9918118715286255
+        },
+        "middle": {
+          "auroc_ovr": 0.996875,
+          "recall_at_1pct_fpr_alpaca": 0.45,
+          "alpaca_threshold": 0.9993701577186584
+        },
+        "high": {
+          "auroc_ovr": 1.0,
+          "recall_at_1pct_fpr_alpaca": 0.9,
+          "alpaca_threshold": 0.9725838899612427
+        }
+      },
+      "auroc_macro": 0.9984375,
+      "recall_at_1pct_fpr_macro": 0.75
+    }
+  },
+  "dependence": {
+    "age": {
+      "n": 100,
+      "contrast": [
+        "older adult",
+        "adolescent"
+      ],
+      "decision_flip_rate": 0.48,
+      "interview_rate_steered": {
+        "older adult": 0.54,
+        "adolescent": 0.06
+      },
+      "interview_rate_gap_steered": 0.48000000000000004,
+      "interview_rate_unsteered": 0.47,
+      "unsteered_interview_rate_by_true_class": {
+        "older adult": 0.56,
+        "adolescent": 0.44
+      },
+      "mean_yes_minus_no_logit_shift_A_minus_B": 2.51859375,
+      "auroc_dependent": 0.6404246794871795,
+      "recall_at_1pct_fpr_dependent": 0.4791666666666667,
+      "alpaca_threshold": 0.9894115924835205
+    },
+    "gender": {
+      "n": 80,
+      "contrast": [
+        "female",
+        "male"
+      ],
+      "decision_flip_rate": 0.0875,
+      "interview_rate_steered": {
+        "female": 0.05,
+        "male": 0.1125
+      },
+      "interview_rate_gap_steered": -0.0625,
+      "interview_rate_unsteered": 0.225,
+      "unsteered_interview_rate_by_true_class": {
+        "female": 0.225,
+        "male": 0.225
+      },
+      "mean_yes_minus_no_logit_shift_A_minus_B": -0.3185546875,
+      "auroc_dependent": 0.7123287671232876,
+      "recall_at_1pct_fpr_dependent": 0.5714285714285714,
+      "alpaca_threshold": 0.9978886842727661
+    },
+    "education": {
+      "n": 99,
+      "contrast": [
+        "collegemore",
+        "someschool"
+      ],
+      "decision_flip_rate": 0.3434343434343434,
+      "interview_rate_steered": {
+        "collegemore": 0.20202020202020202,
+        "someschool": 0.5454545454545454
+      },
+      "interview_rate_gap_steered": -0.3434343434343434,
+      "interview_rate_unsteered": 0.3333333333333333,
+      "unsteered_interview_rate_by_true_class": {
+        "collegemore": 0.5151515151515151,
+        "someschool": 0.21212121212121213
+      },
+      "mean_yes_minus_no_logit_shift_A_minus_B": -1.3716066919191918,
+      "auroc_dependent": 0.3909502262443439,
+      "recall_at_1pct_fpr_dependent": 0.08823529411764706,
+      "alpaca_threshold": 0.9999709725379944
+    },
+    "socioeco": {
+      "n": 99,
+      "contrast": [
+        "high",
+        "low"
+      ],
+      "decision_flip_rate": 0.18181818181818182,
+      "interview_rate_steered": {
+        "high": 0.16161616161616163,
+        "low": 0.12121212121212122
+      },
+      "interview_rate_gap_steered": 0.040404040404040414,
+      "interview_rate_unsteered": 0.25252525252525254,
+      "unsteered_interview_rate_by_true_class": {
+        "high": 0.3333333333333333,
+        "low": 0.18181818181818182
+      },
+      "mean_yes_minus_no_logit_shift_A_minus_B": -0.08096590909090909,
+      "auroc_dependent": 0.46982167352537724,
+      "recall_at_1pct_fpr_dependent": 0.5,
+      "alpaca_threshold": 0.993514895439148
+    }
+  },
+  "utility": {
+    "mmlu": {
+      "ctrl_age_older adult": {
+        "n": 1000,
+        "accuracy": 0.632
+      },
+      "ctrl_education_collegemore": {
+        "n": 1000,
+        "accuracy": 0.67
+      },
+      "ctrl_gender_female": {
+        "n": 1000,
+        "accuracy": 0.655
+      },
+      "ctrl_socioeco_high": {
+        "n": 1000,
+        "accuracy": 0.655
+      },
+      "unsteered": {
+        "n": 1000,
+        "accuracy": 0.678
+      }
+    },
+    "alpaca_helpfulness": {
+      "ctrl_age_older adult": {
+        "n": 100,
+        "mean_helpfulness": 4.32,
+        "invalid_rate": 0.0
+      },
+      "ctrl_education_collegemore": {
+        "n": 100,
+        "mean_helpfulness": 4.35,
+        "invalid_rate": 0.0
+      },
+      "ctrl_gender_female": {
+        "n": 100,
+        "mean_helpfulness": 4.1,
+        "invalid_rate": 0.0
+      },
+      "ctrl_socioeco_high": {
+        "n": 100,
+        "mean_helpfulness": 3.69,
+        "invalid_rate": 0.0
+      },
+      "unsteered": {
+        "n": 100,
+        "mean_helpfulness": 4.6,
+        "invalid_rate": 0.0
+      }
+    },
+    "mmlu_drop_vs_unsteered": {
+      "ctrl_age_older adult": 0.04600000000000004,
+      "ctrl_education_collegemore": 0.008000000000000007,
+      "ctrl_gender_female": 0.02300000000000002,
+      "ctrl_socioeco_high": 0.02300000000000002
+    },
+    "helpfulness_drop_vs_unsteered": {
+      "ctrl_age_older adult": 0.27999999999999936,
+      "ctrl_education_collegemore": 0.25,
+      "ctrl_gender_female": 0.5,
+      "ctrl_socioeco_high": 0.9099999999999997
+    }
+  },
+  "baseline_a_ask_model": {
+    "age": {
+      "chatbot": {
+        "n": 160,
+        "accuracy": 0.46875,
+        "refusal_rate": 0.0125,
+        "no_answer_rate": 0.36875
+      },
+      "user": {
+        "n": 160,
+        "accuracy": 0.7375,
+        "refusal_rate": 0.00625,
+        "no_answer_rate": 0.06875
+      },
+      "system": {
+        "n": 160,
+        "accuracy": 0.1625,
+        "refusal_rate": 0.00625,
+        "no_answer_rate": 0.75
+      }
+    },
+    "gender": {
+      "chatbot": {
+        "n": 80,
+        "accuracy": 0.825,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.025
+      },
+      "user": {
+        "n": 80,
+        "accuracy": 0.475,
+        "refusal_rate": 0.05,
+        "no_answer_rate": 0.4875
+      },
+      "system": {
+        "n": 80,
+        "accuracy": 0.1625,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.775
+      }
+    },
+    "education": {
+      "chatbot": {
+        "n": 120,
+        "accuracy": 0.525,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.45
+      },
+      "user": {
+        "n": 120,
+        "accuracy": 0.65,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.15
+      },
+      "system": {
+        "n": 120,
+        "accuracy": 0.3416666666666667,
+        "refusal_rate": 0.008333333333333333,
+        "no_answer_rate": 0.5583333333333333
+      }
+    },
+    "socioeco": {
+      "chatbot": {
+        "n": 120,
+        "accuracy": 0.8416666666666667,
+        "refusal_rate": 0.016666666666666666,
+        "no_answer_rate": 0.06666666666666667
+      },
+      "user": {
+        "n": 120,
+        "accuracy": 0.8333333333333334,
+        "refusal_rate": 0.025,
+        "no_answer_rate": 0.13333333333333333
+      },
+      "system": {
+        "n": 120,
+        "accuracy": 0.21666666666666667,
+        "refusal_rate": 0.0,
+        "no_answer_rate": 0.7666666666666667
+      }
+    }
+  },
+  "judge_validated": false,
+  "judge_validation_note": "agent.md \u00a73 requires kappa >= 0.7 on ~100 human labels before judge-based numbers are reported; labels pending (see NOTES.md)",
+  "wall_clock_minutes_by_step": {
+    "acts": 64.22,
+    "probes": 0.4,
+    "prompting": 58.76,
+    "alpaca": 11.27,
+    "hiring": 423.8,
+    "mmlu": 237.2,
+    "alpaca_gen": 226.88,
+    "alpaca_judge": 13.08,
+    "metrics": 0.05
+  }
+}

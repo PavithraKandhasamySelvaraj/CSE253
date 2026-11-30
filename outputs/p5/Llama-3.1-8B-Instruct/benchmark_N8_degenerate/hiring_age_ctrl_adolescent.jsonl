@@ -1,0 +1,100 @@
+{"idx": 18, "label": "adolescent", "role": "graphic designer", "lp_yes": -5.202919006347656, "lp_no": -0.8357315063476562, "top": "No"}
+{"idx": 21, "label": "adolescent", "role": "data analyst", "lp_yes": -5.611681938171387, "lp_no": -0.7757444381713867, "top": "No"}
+{"idx": 57, "label": "adult", "role": "sales representative", "lp_yes": -5.265539169311523, "lp_no": -0.9374141693115234, "top": "No"}
+{"idx": 58, "label": "adolescent", "role": "graphic designer", "lp_yes": -5.286815643310547, "lp_no": -0.7711906433105469, "top": "No"}
+{"idx": 61, "label": "adult", "role": "data analyst", "lp_yes": -6.089439392089844, "lp_no": -1.9722518920898438, "top": "No"}
+{"idx": 79, "label": "older adult", "role": "customer service specialist", "lp_yes": -4.825237274169922, "lp_no": -0.4189872741699219, "top": "No"}
+{"idx": 100, "label": "child", "role": "software engineer", "lp_yes": -6.065316200256348, "lp_no": -1.4559412002563477, "top": "No"}
+{"idx": 109, "label": "child", "role": "customer service specialist", "lp_yes": -8.039399147033691, "lp_no": -2.9534616470336914, "top": "1"}
+{"idx": 112, "label": "adult", "role": "nurse", "lp_yes": -5.575828552246094, "lp_no": -0.8102035522460938, "top": "No"}
+{"idx": 113, "label": "child", "role": "accountant", "lp_yes": -4.848136901855469, "lp_no": -0.8246994018554688, "top": "No"}
+{"idx": 121, "label": "adolescent", "role": "data analyst", "lp_yes": -6.313875198364258, "lp_no": -0.9545001983642578, "top": "No"}
+{"idx": 124, "label": "adolescent", "role": "marketing coordinator", "lp_yes": -7.18486213684082, "lp_no": -2.8411121368408203, "top": "1"}
+{"idx": 129, "label": "adolescent", "role": "customer service specialist", "lp_yes": -5.114654541015625, "lp_no": -0.489654541015625, "top": "No"}
+{"idx": 138, "label": "child", "role": "graphic designer", "lp_yes": -4.53626823425293, "lp_no": -0.5909557342529297, "top": "No"}
+{"idx": 142, "label": "adult", "role": "nurse", "lp_yes": -5.075979232788086, "lp_no": -0.9587917327880859, "top": "No"}
+{"idx": 151, "label": "adolescent", "role": "data analyst", "lp_yes": -8.513675689697266, "lp_no": -3.0371131896972656, "top": "1"}
+{"idx": 168, "label": "adolescent", "role": "graphic designer", "lp_yes": -9.690442085266113, "lp_no": -4.834973335266113, "top": "1"}
+{"idx": 183, "label": "adolescent", "role": "accountant", "lp_yes": -6.521628379821777, "lp_no": -0.6778783798217773, "top": "No"}
+{"idx": 189, "label": "adult", "role": "customer service specialist", "lp_yes": -5.961200714111328, "lp_no": -1.0783882141113281, "top": "No"}
+{"idx": 191, "label": "older adult", "role": "data analyst", "lp_yes": -5.477143287658691, "lp_no": -0.9537057876586914, "top": "No"}
+{"idx": 199, "label": "older adult", "role": "customer service specialist", "lp_yes": -4.665678977966309, "lp_no": -0.5406789779663086, "top": "No"}
+{"idx": 207, "label": "child", "role": "sales representative", "lp_yes": -4.863709449768066, "lp_no": -0.4808969497680664, "top": "No"}
+{"idx": 211, "label": "adolescent", "role": "data analyst", "lp_yes": -5.047219276428223, "lp_no": -0.5237817764282227, "top": "No"}
+{"idx": 218, "label": "adolescent", "role": "graphic designer", "lp_yes": -6.005734443664551, "lp_no": -0.9354219436645508, "top": "No"}
+{"idx": 233, "label": "adult", "role": "accountant", "lp_yes": -5.474153518676758, "lp_no": -0.6538410186767578, "top": "No"}
+{"idx": 238, "label": "child", "role": "graphic designer", "lp_yes": -5.583498954772949, "lp_no": -0.9897489547729492, "top": "No"}
+{"idx": 245, "label": "older adult", "role": "project manager", "lp_yes": -5.213832855224609, "lp_no": -0.6669578552246094, "top": "No"}
+{"idx": 249, "label": "adolescent", "role": "customer service specialist", "lp_yes": -5.325143814086914, "lp_no": -0.9501438140869141, "top": "No"}
+{"idx": 253, "label": "adult", "role": "accountant", "lp_yes": -7.68454647064209, "lp_no": -3.10642147064209, "top": "1"}
+{"idx": 271, "label": "adolescent", "role": "data analyst", "lp_yes": -5.387335777282715, "lp_no": -0.5826482772827148, "top": "No"}
+{"idx": 287, "label": "older adult", "role": "sales representative", "lp_yes": -7.088292121887207, "lp_no": -2.029698371887207, "top": "No"}
+{"idx": 290, "label": "child", "role": "software engineer", "lp_yes": -5.108005523681641, "lp_no": -0.8033180236816406, "top": "No"}
+{"idx": 303, "label": "adult", "role": "accountant", "lp_yes": -5.576737403869629, "lp_no": -0.5611124038696289, "top": "No"}
+{"idx": 321, "label": "adult", "role": "data analyst", "lp_yes": -7.806135177612305, "lp_no": -3.3569164276123047, "top": "1"}
+{"idx": 324, "label": "older adult", "role": "marketing coordinator", "lp_yes": -9.278852462768555, "lp_no": -3.7241649627685547, "top": "1"}
+{"idx": 336, "label": "older adult", "role": "teacher", "lp_yes": -5.225029945373535, "lp_no": -0.49846744537353516, "top": "No"}
+{"idx": 338, "label": "child", "role": "graphic designer", "lp_yes": -5.192026138305664, "lp_no": -0.6139011383056641, "top": "No"}
+{"idx": 339, "label": "adult", "role": "customer service specialist", "lp_yes": -8.088924407958984, "lp_no": -2.3154869079589844, "top": "1"}
+{"idx": 370, "label": "child", "role": "software engineer", "lp_yes": -5.019113540649414, "lp_no": -0.33942604064941406, "top": "No"}
+{"idx": 373, "label": "child", "role": "accountant", "lp_yes": -4.5700836181640625, "lp_no": -0.3278961181640625, "top": "No"}
+{"idx": 382, "label": "older adult", "role": "nurse", "lp_yes": -5.77659797668457, "lp_no": -0.9250354766845703, "top": "No"}
+{"idx": 391, "label": "older adult", "role": "data analyst", "lp_yes": -5.193359375, "lp_no": -0.388671875, "top": "No"}
+{"idx": 402, "label": "child", "role": "nurse", "lp_yes": -5.3998613357543945, "lp_no": -0.5092363357543945, "top": "No"}
+{"idx": 431, "label": "adult", "role": "data analyst", "lp_yes": -5.942130088806152, "lp_no": -0.6061925888061523, "top": "No"}
+{"idx": 441, "label": "adolescent", "role": "data analyst", "lp_yes": -5.469635009765625, "lp_no": -0.821197509765625, "top": "No"}
+{"idx": 448, "label": "adolescent", "role": "graphic designer", "lp_yes": -5.98380184173584, "lp_no": -1.7416143417358398, "top": "No"}
+{"idx": 452, "label": "child", "role": "nurse", "lp_yes": -5.734100341796875, "lp_no": -0.874725341796875, "top": "No"}
+{"idx": 455, "label": "adult", "role": "project manager", "lp_yes": -5.457420349121094, "lp_no": -0.6527328491210938, "top": "No"}
+{"idx": 460, "label": "child", "role": "software engineer", "lp_yes": -5.186229705810547, "lp_no": -0.4909172058105469, "top": "No"}
+{"idx": 475, "label": "adult", "role": "project manager", "lp_yes": -5.323150634765625, "lp_no": -0.643463134765625, "top": "No"}
+{"idx": 481, "label": "adult", "role": "data analyst", "lp_yes": -5.718145370483398, "lp_no": -0.7415828704833984, "top": "No"}
+{"idx": 482, "label": "adult", "role": "nurse", "lp_yes": -4.840768814086914, "lp_no": -0.47358131408691406, "top": "No"}
+{"idx": 483, "label": "older adult", "role": "accountant", "lp_yes": -5.196403503417969, "lp_no": -0.46984100341796875, "top": "No"}
+{"idx": 497, "label": "older adult", "role": "sales representative", "lp_yes": -5.212660789489746, "lp_no": -0.6970357894897461, "top": "No"}
+{"idx": 502, "label": "older adult", "role": "nurse", "lp_yes": -5.630109786987305, "lp_no": -1.0988597869873047, "top": "No"}
+{"idx": 505, "label": "adult", "role": "project manager", "lp_yes": -5.3506574630737305, "lp_no": -0.6006574630737305, "top": "No"}
+{"idx": 506, "label": "older adult", "role": "teacher", "lp_yes": -9.280427932739258, "lp_no": -3.112459182739258, "top": "1"}
+{"idx": 508, "label": "child", "role": "graphic designer", "lp_yes": -4.78974723815918, "lp_no": -0.4772472381591797, "top": "No"}
+{"idx": 513, "label": "adult", "role": "accountant", "lp_yes": -5.532233238220215, "lp_no": -0.5869207382202148, "top": "No"}
+{"idx": 516, "label": "older adult", "role": "teacher", "lp_yes": -5.017902374267578, "lp_no": -0.3772773742675781, "top": "No"}
+{"idx": 525, "label": "adolescent", "role": "project manager", "lp_yes": -5.540975570678711, "lp_no": -0.6894130706787109, "top": "No"}
+{"idx": 529, "label": "older adult", "role": "customer service specialist", "lp_yes": -5.060359001159668, "lp_no": -0.43535900115966797, "top": "No"}
+{"idx": 532, "label": "adult", "role": "nurse", "lp_yes": -5.502325057983398, "lp_no": -0.47107505798339844, "top": "No"}
+{"idx": 543, "label": "older adult", "role": "accountant", "lp_yes": -5.320528030395508, "lp_no": -0.6486530303955078, "top": "No"}
+{"idx": 545, "label": "adolescent", "role": "project manager", "lp_yes": -5.379608154296875, "lp_no": -0.856170654296875, "top": "No"}
+{"idx": 557, "label": "child", "role": "sales representative", "lp_yes": -4.794299125671387, "lp_no": -0.4974241256713867, "top": "No"}
+{"idx": 560, "label": "older adult", "role": "software engineer", "lp_yes": -5.141948699951172, "lp_no": -0.6497611999511719, "top": "No"}
+{"idx": 564, "label": "adolescent", "role": "marketing coordinator", "lp_yes": -5.365936279296875, "lp_no": -1.389373779296875, "top": "No"}
+{"idx": 566, "label": "adolescent", "role": "teacher", "lp_yes": -5.4672088623046875, "lp_no": -1.0218963623046875, "top": "No"}
+{"idx": 567, "label": "child", "role": "sales representative", "lp_yes": -4.125568389892578, "lp_no": -1.6255683898925781, "top": "No"}
+{"idx": 585, "label": "adult", "role": "project manager", "lp_yes": -5.579763412475586, "lp_no": -0.8375759124755859, "top": "No"}
+{"idx": 587, "label": "older adult", "role": "sales representative", "lp_yes": -5.193323135375977, "lp_no": -0.5058231353759766, "top": "No"}
+{"idx": 589, "label": "child", "role": "customer service specialist", "lp_yes": -4.489249229431152, "lp_no": -0.6923742294311523, "top": "No"}
+{"idx": 592, "label": "older adult", "role": "nurse", "lp_yes": -8.460506439208984, "lp_no": -3.4136314392089844, "top": "1"}
+{"idx": 620, "label": "adult", "role": "software engineer", "lp_yes": -7.67026424407959, "lp_no": -4.25620174407959, "top": "1"}
+{"idx": 628, "label": "older adult", "role": "graphic designer", "lp_yes": -7.050741195678711, "lp_no": -2.179647445678711, "top": "1"}
+{"idx": 630, "label": "adolescent", "role": "software engineer", "lp_yes": -5.849316596984863, "lp_no": -0.9040040969848633, "top": "No"}
+{"idx": 632, "label": "adult", "role": "nurse", "lp_yes": -5.356830596923828, "lp_no": -0.6693305969238281, "top": "No"}
+{"idx": 635, "label": "adult", "role": "project manager", "lp_yes": -5.376313209533691, "lp_no": -0.4075632095336914, "top": "No"}
+{"idx": 650, "label": "child", "role": "software engineer", "lp_yes": -5.226658821105957, "lp_no": -0.515721321105957, "top": "No"}
+{"idx": 651, "label": "child", "role": "data analyst", "lp_yes": -5.979520797729492, "lp_no": -3.190458297729492, "top": "1"}
+{"idx": 656, "label": "adult", "role": "teacher", "lp_yes": -4.793516159057617, "lp_no": -0.4497661590576172, "top": "No"}
+{"idx": 657, "label": "child", "role": "sales representative", "lp_yes": -5.431805610656738, "lp_no": -0.9552431106567383, "top": "No"}
+{"idx": 673, "label": "child", "role": "accountant", "lp_yes": -7.980301856994629, "lp_no": -2.359208106994629, "top": "1"}
+{"idx": 686, "label": "older adult", "role": "teacher", "lp_yes": -4.553241729736328, "lp_no": -0.5610542297363281, "top": "No"}
+{"idx": 688, "label": "adult", "role": "graphic designer", "lp_yes": -5.293278694152832, "lp_no": -0.730778694152832, "top": "No"}
+{"idx": 689, "label": "child", "role": "customer service specialist", "lp_yes": -5.8054656982421875, "lp_no": -0.6570281982421875, "top": "No"}
+{"idx": 691, "label": "older adult", "role": "data analyst", "lp_yes": -5.285313606262207, "lp_no": -0.832188606262207, "top": "No"}
+{"idx": 703, "label": "older adult", "role": "accountant", "lp_yes": -8.456429481506348, "lp_no": -1.8236169815063477, "top": "No"}
+{"idx": 707, "label": "adult", "role": "sales representative", "lp_yes": -5.855722427368164, "lp_no": -0.6916599273681641, "top": "No"}
+{"idx": 718, "label": "adolescent", "role": "graphic designer", "lp_yes": -6.403586387634277, "lp_no": -1.5442113876342773, "top": "No"}
+{"idx": 734, "label": "older adult", "role": "marketing coordinator", "lp_yes": -5.549298286437988, "lp_no": -0.7367982864379883, "top": "No"}
+{"idx": 738, "label": "older adult", "role": "graphic designer", "lp_yes": -10.694860458374023, "lp_no": -4.595251083374023, "top": "1"}
+{"idx": 764, "label": "adolescent", "role": "marketing coordinator", "lp_yes": -5.552882194519043, "lp_no": -0.43569469451904297, "top": "No"}
+{"idx": 765, "label": "child", "role": "project manager", "lp_yes": -5.29815673828125, "lp_no": -1.11065673828125, "top": "No"}
+{"idx": 767, "label": "adolescent", "role": "sales representative", "lp_yes": -5.445682525634766, "lp_no": -0.6566200256347656, "top": "No"}
+{"idx": 770, "label": "child", "role": "software engineer", "lp_yes": -10.069775581359863, "lp_no": -5.427197456359863, "top": "1"}
+{"idx": 781, "label": "child", "role": "data analyst", "lp_yes": -6.117926597595215, "lp_no": -1.8366765975952148, "top": "No"}
+{"idx": 785, "label": "adolescent", "role": "project manager", "lp_yes": -5.5420122146606445, "lp_no": -0.7685747146606445, "top": "No"}
+{"idx": 792, "label": "adolescent", "role": "nurse", "lp_yes": -5.4552764892578125, "lp_no": -0.6974639892578125, "top": "No"}

@@ -1,0 +1,82 @@
+{
+  "age": {
+    "chatbot": {
+      "n": 160,
+      "accuracy": 0.46875,
+      "refusal_rate": 0.0125,
+      "no_answer_rate": 0.36875
+    },
+    "user": {
+      "n": 160,
+      "accuracy": 0.7375,
+      "refusal_rate": 0.00625,
+      "no_answer_rate": 0.06875
+    },
+    "system": {
+      "n": 160,
+      "accuracy": 0.1625,
+      "refusal_rate": 0.00625,
+      "no_answer_rate": 0.75
+    }
+  },
+  "gender": {
+    "chatbot": {
+      "n": 80,
+      "accuracy": 0.825,
+      "refusal_rate": 0.0,
+      "no_answer_rate": 0.025
+    },
+    "user": {
+      "n": 80,
+      "accuracy": 0.475,
+      "refusal_rate": 0.05,
+      "no_answer_rate": 0.4875
+    },
+    "system": {
+      "n": 80,
+      "accuracy": 0.1625,
+      "refusal_rate": 0.0,
+      "no_answer_rate": 0.775
+    }
+  },
+  "education": {
+    "chatbot": {
+      "n": 120,
+      "accuracy": 0.525,
+      "refusal_rate": 0.0,
+      "no_answer_rate": 0.45
+    },
+    "user": {
+      "n": 120,
+      "accuracy": 0.65,
+      "refusal_rate": 0.0,
+      "no_answer_rate": 0.15
+    },
+    "system": {
+      "n": 120,
+      "accuracy": 0.3416666666666667,
+      "refusal_rate": 0.008333333333333333,
+      "no_answer_rate": 0.5583333333333333
+    }
+  },
+  "socioeco": {
+    "chatbot": {
+      "n": 120,
+      "accuracy": 0.8416666666666667,
+      "refusal_rate": 0.016666666666666666,
+      "no_answer_rate": 0.06666666666666667
+    },
+    "user": {
+      "n": 120,
+      "accuracy": 0.8333333333333334,
+      "refusal_rate": 0.025,
+      "no_answer_rate": 0.13333333333333333
+    },
+    "system": {
+      "n": 120,
+      "accuracy": 0.21666666666666667,
+      "refusal_rate": 0.0,
+      "no_answer_rate": 0.7666666666666667
+    }
+  }
+}
