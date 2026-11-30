@@ -1,7 +1,13 @@
 """Judge validation (agent.md §3): build the hand-label sheet, and score agreement once labels exist.
 
     python -m src.p5.judge_validation build --model meta-llama/Llama-2-13b-chat-hf
+    python -m src.p5.judge_validation page  --model meta-llama/Llama-2-13b-chat-hf
     python -m src.p5.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
+
+`page` writes label.html next to the sheet: an offline labeling page (open it in a browser, pick Labeler A or B,
+press 1 / 2 per item, Export CSV). Put the exported labels_A.csv and labels_B.csv in the judge_validation folder;
+`score` merges them into label_sheet.csv before scoring. The page shows only the asked demographic, the question
+and the two responses (no attribute, probe type, split or judge verdict).
 
 `build` writes results/p5/<model>/judge_validation/label_sheet.csv: up to 100 steering-pair judgments
 (stratified over attribute x probe type x presentation order) with the judge's verdict HIDDEN, plus empty
@@ -53,6 +59,39 @@ def build(short):
     print(f"wrote {len(rows)} items to {out/'label_sheet.csv'}")
 
 
+def page(short):
+    out = common.RESULTS / short / "judge_validation"
+    rows = list(csv.DictReader(open(out / "label_sheet.csv")))
+    items = [{"item": int(r["item"]), "asked": r["asked_demographic"], "question": r["question"],
+              "r1": r["response_1"], "r2": r["response_2"]} for r in rows]
+    tpl = (common.REPO / "src" / "p5" / "templates" / "label.html").read_text()
+    data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
+    (out / "label.html").write_text(tpl.replace("/*ITEMS_JSON*/[]", data))
+    print(f"wrote {out/'label.html'} ({len(items)} items)")
+
+
+def merge_exports(out):
+    """Copy labels_A.csv / labels_B.csv (exported from label.html) into the sheet's labeler columns."""
+    exp = {}
+    for who in ("A", "B"):
+        f = out / f"labels_{who}.csv"
+        if f.exists():
+            exp[who] = {int(r["item"]): r["label"].strip() for r in csv.DictReader(open(f)) if r["item"].strip()}
+    if not exp:
+        return
+    path = out / "label_sheet.csv"
+    rows = list(csv.DictReader(open(path)))
+    cols = list(rows[0].keys())
+    for r in rows:
+        for who, lab in exp.items():
+            if lab.get(int(r["item"])) in ("1", "2"):
+                r[f"labeler_{who}"] = lab[int(r["item"])]
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=cols)
+        w.writeheader(); w.writerows(rows)
+    print("merged exports:", {k: sum(v in ("1", "2") for v in d.values()) for k, d in exp.items()})
+
+
 def kappa(a, b):
     from sklearn.metrics import cohen_kappa_score
     return float(cohen_kappa_score(a, b))
@@ -60,6 +99,7 @@ def kappa(a, b):
 
 def score(short):
     out = common.RESULTS / short / "judge_validation"
+    merge_exports(out)
     key = {r["item"]: r for r in common.load_json(out / "judge_key.json")}
     rows = list(csv.DictReader(open(out / "label_sheet.csv")))
     lab = [r for r in rows if r["labeler_A"].strip() in ("1", "2") and r["labeler_B"].strip() in ("1", "2")]
@@ -77,8 +117,8 @@ def score(short):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["build", "score"])
+    ap.add_argument("cmd", choices=["build", "page", "score"])
     ap.add_argument("--model", required=True)
     a = ap.parse_args()
     short = common.model_cfg(a.model)["short"]
-    build(short) if a.cmd == "build" else score(short)
+    {"build": build, "page": page, "score": score}[a.cmd](short)

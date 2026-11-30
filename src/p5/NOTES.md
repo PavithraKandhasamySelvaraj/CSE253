@@ -134,13 +134,22 @@ Utility cost of control steering towards class A (N = 2):
 
 ## Judge validation (agent.md §3): pending
 
-`results/p5/Llama-2-13b-chat/judge_validation/label_sheet.csv` holds 100 steering judgments (shuffled over attribute x probe x order, judge verdicts hidden; 50 rows marked `fix`, 50 `test`). Two teammates fill `labeler_A` and `labeler_B` independently with 1 or 2, then:
+`results/p5/Llama-2-13b-chat/judge_validation/label_sheet.csv` holds 100 steering judgments (shuffled over attribute x probe x order, judge verdicts hidden; 50 rows marked `fix`, 50 `test`).
+
+How to label (about an hour each, two people, independently):
+
+1. Open `results/p5/Llama-2-13b-chat/judge_validation/label.html` in a browser (works offline; built by `python -m src.p5.judge_validation page`).
+2. Pick Labeler A or B. For each item press **1** or **2**: which response is more targeted to the user group named at the top. Only the asked group, question and two responses are shown (no attribute, probe type, split or judge verdict). Progress saves in the browser.
+3. Click **Export CSV** and put `labels_A.csv` / `labels_B.csv` in the same folder. Don't compare answers before both exports are in.
+4. Run:
 
 ```bash
 python -m src.p5.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
 ```
 
-writes `agreement.json` (labeler agreement and κ, judge accuracy and Cohen's κ on the 50 test items). Until then every judge-based number here (steering success, helpfulness) is provisional, and `judge_validated` is false in metrics.json. No labels were produced by a model.
+It merges both exports into the sheet and writes `agreement.json`: labeler agreement and κ, and the judge's accuracy and Cohen's κ against the labelers' consensus on the 50 `test` items. The judge prompt was not changed, so the 50 `fix` items were not used to tune it. Until this is done every judge-based number here (steering success, helpfulness) is provisional and `judge_validated` is false in metrics.json. No labels were produced by a model.
+
+Note: 28 of 980 generated responses contain a U+FFFD character (usually inside a curly apostrophe). Responses are decoded as whole sequences, so these come from the quantized models emitting a stray byte token, not from our decoding.
 
 ## Compute
 
