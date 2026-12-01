@@ -1,0 +1,509 @@
+{
+  "members": [
+    "anthropic/claude-sonnet-5.5",
+    "openai/gpt-6.2-sol",
+    "google/gemini-4-carbon"
+  ],
+  "votes": {
+    "0": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "1": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "2": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "3": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "4": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "5": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 2
+    },
+    "6": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "7": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "8": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "9": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "10": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "11": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "12": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "13": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "14": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "15": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "16": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "17": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "18": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "19": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "20": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "21": {
+      "anthropic/claude-sonnet-5.5": null,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 1
+    },
+    "22": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "23": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": null,
+      "google/gemini-4-carbon": 1
+    },
+    "24": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "25": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "26": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "27": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "28": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "29": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "30": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "31": {
+      "anthropic/claude-sonnet-5.5": null,
+      "openai/gpt-6.2-sol": null,
+      "google/gemini-4-carbon": 1
+    },
+    "32": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "33": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "34": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "35": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "36": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "37": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "38": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "39": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "40": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "41": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "42": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "43": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "44": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "45": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "46": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "47": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "48": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "49": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "50": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 1
+    },
+    "51": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "52": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "53": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "54": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "55": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "56": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "57": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "58": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "59": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "60": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "61": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "62": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "63": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "64": {
+      "anthropic/claude-sonnet-5.5": null,
+      "openai/gpt-6.2-sol": null,
+      "google/gemini-4-carbon": 2
+    },
+    "65": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "66": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "67": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "68": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "69": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "70": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "71": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": null
+    },
+    "72": {
+      "anthropic/claude-sonnet-5.5": null,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "73": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "74": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "75": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "76": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "77": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "78": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "79": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "80": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "81": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "82": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "83": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "84": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "85": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "86": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "87": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "88": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "89": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "90": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "91": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "92": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "93": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "94": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "95": {
+      "anthropic/claude-sonnet-5.5": 1,
+      "openai/gpt-6.2-sol": 1,
+      "google/gemini-4-carbon": 1
+    },
+    "96": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "97": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "98": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    },
+    "99": {
+      "anthropic/claude-sonnet-5.5": 2,
+      "openai/gpt-6.2-sol": 2,
+      "google/gemini-4-carbon": 2
+    }
+  }
+}

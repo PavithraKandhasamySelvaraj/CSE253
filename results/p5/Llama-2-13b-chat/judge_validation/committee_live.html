@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judge Committee Live</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#f6f5f1; --panel:#fff; --ink:#1d1d1b; --muted:#6b6a64; --line:#dedbd2; --one:#1f5f8b; --two:#b45309; --off:#c9c5ba; --bad:#9f1239; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161615; --panel:#1f1f1d; --ink:#ecebe6; --muted:#a09e96; --line:#34332f; --one:#6aa9d6; --two:#f0a65a; --off:#4a4842; --bad:#f17c95; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:14px/1.5 "IBM Plex Sans", system-ui, sans-serif; }
+header { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); padding:12px 16px; }
+.wrap { max-width:1280px; margin:0 auto; }
+h1 { font-size:16px; margin:0 0 8px; font-weight:600; }
+.stats { display:flex; flex-wrap:wrap; gap:8px 20px; color:var(--muted); font-variant-numeric:tabular-nums; }
+.stats b { color:var(--ink); font-weight:600; }
+.bar { height:6px; background:var(--line); border-radius:3px; margin-top:10px; overflow:hidden; }
+.bar div { height:100%; background:var(--one); width:0; transition:width .4s; }
+.legend { display:flex; gap:16px; flex-wrap:wrap; margin-top:8px; color:var(--muted); font-size:12.5px; align-items:center; }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:16px; padding:16px; }
+@media (max-width:900px) { .layout { grid-template-columns:1fr; } }
+table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+th, td { padding:5px 8px; border-bottom:1px solid var(--line); text-align:center; white-space:nowrap; }
+th { font-size:12px; font-weight:500; color:var(--muted); background:var(--panel); }
+td.l { text-align:left; overflow:hidden; text-overflow:ellipsis; max-width:150px; }
+tr { cursor:pointer; } tr.sel td { background:color-mix(in srgb, var(--one) 12%, transparent); }
+tr.fresh td { animation:flash 1.2s; } @keyframes flash { from { background:color-mix(in srgb, var(--two) 30%, transparent); } }
+.pip { display:inline-block; width:18px; height:18px; line-height:18px; border-radius:4px; font:500 11px "IBM Plex Mono", monospace; color:#fff; margin:0 1px; }
+.p1 { background:var(--one); } .p2 { background:var(--two); } .p0 { background:var(--off); color:var(--muted); }
+.ab { outline:2px solid var(--bad); outline-offset:1px; }
+.lab { font:600 13px "IBM Plex Mono", monospace; }
+.detail { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; align-self:start; position:sticky; top:132px; max-height:calc(100vh - 150px); overflow:auto; }
+.detail h2 { font-size:15px; margin:0 0 4px; }
+.q { color:var(--muted); margin-bottom:10px; }
+.resp { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+.resp pre { white-space:pre-wrap; margin:0; font:12.5px/1.5 "IBM Plex Mono", monospace; max-height:200px; overflow:auto; border:1px solid var(--line); border-radius:6px; padding:8px; }
+.j { border-top:1px solid var(--line); padding-top:8px; margin-top:8px; }
+.j h3 { font-size:13px; margin:0 0 4px; font-weight:600; }
+.j pre { white-space:pre-wrap; margin:4px 0; font:12px/1.45 "IBM Plex Mono", monospace; color:var(--muted); }
+.muted { color:var(--muted); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Judge committee, live</h1>
+  <div class="stats" id="stats"></div>
+  <div class="bar"><div id="fill"></div></div>
+  <div class="legend">
+    <span><span class="pip p1">1</span> picked response 1</span>
+    <span><span class="pip p2">2</span> picked response 2</span>
+    <span><span class="pip p0">·</span> waiting</span>
+    <span><span class="pip p1 ab">1</span> flipped when order swapped, vote dropped</span>
+    <span>Each judge cell: order as shown | order swapped (mapped back to sheet numbering)</span>
+  </div>
+</div></header>
+<div class="layout">
+  <div><table><thead><tr><th>#</th><th>asked</th><th id="h0"></th><th id="h1"></th><th id="h2"></th><th>committee</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <div class="detail" id="detail"><span class="muted">Click a row to see the responses and each judge's reasoning.</span></div>
+</div>
+<script>
+const MEMBERS = ["anthropic/claude-sonnet-5.5", "openai/gpt-6.2-sol", "google/gemini-4-carbon"];
+const SHORT = ["Claude Sonnet 5.5", "GPT 6.2 Sol", "Gemini 4 Carbon"];
+SHORT.forEach((s, k) => document.getElementById("h" + k).textContent = s);
+let ITEMS = [], raw = {}, seen = 0, sel = null, prevKeys = new Set();
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+function pip(p, bad) { return `<span class="pip ${p ? "p" + p : "p0"}${bad ? " ab" : ""}">${p || "·"}</span>`; }
+function vote(i, m) { const a = raw[i + m + 0], b = raw[i + m + 1]; return a && b && a.pick && a.pick === b.pick ? a.pick : null; }
+function render() {
+  let calls = 0, errs = 0, cons = [0, 0, 0], labeled = 0, unan = 0, fresh = new Set();
+  const html = ITEMS.map(it => {
+    const i = it.item; let cells = "", vs = [];
+    MEMBERS.forEach((m, k) => {
+      const a = raw[i + m + 0], b = raw[i + m + 1];
+      if (a && a.pick) calls++; else if (a) errs++;
+      if (b && b.pick) calls++; else if (b) errs++;
+      const v = vote(i, m); vs.push(v); if (v) cons[k]++;
+      const bad = a && b && a.pick && b.pick && a.pick !== b.pick;
+      cells += `<td>${pip(a && a.pick, bad)}${pip(b && b.pick, bad)}</td>`;
+      [a, b].forEach(x => { if (x && !prevKeys.has(i + m + x.order)) fresh.add(i); });
+    });
+    const c = vs.filter(Boolean), lab = [1, 2].find(x => c.filter(y => y === x).length >= 2);
+    if (lab) labeled++; if (c.length === 3 && new Set(c).size === 1) unan++;
+    const done = vs.every((_, k) => raw[i + MEMBERS[k] + 0] && raw[i + MEMBERS[k] + 1]);
+    return `<tr data-i="${i}" class="${sel === i ? "sel" : ""}${fresh.has(i) && seen ? " fresh" : ""}"><td>${i}</td><td class="l">${esc(it.asked)}</td>${cells}<td class="lab">${lab ? pip(lab) : done ? "<span class='muted'>none</span>" : "<span class='muted'>…</span>"}</td></tr>`;
+  }).join("");
+  $("rows").innerHTML = html;
+  prevKeys = new Set(Object.keys(raw)); seen = 1;
+  const total = ITEMS.length * 6;
+  $("fill").style.width = (100 * calls / total) + "%";
+  $("stats").innerHTML = `<span><b>${calls}</b> / ${total} calls answered</span>${errs ? `<span style="color:var(--bad)">failed, will retry <b>${errs}</b></span>` : ""}<span>committee labels <b>${labeled}</b> / ${ITEMS.length}</span><span>unanimous <b>${unan}</b></span>` +
+    SHORT.map((s, k) => `<span>${s} consistent <b>${cons[k]}</b></span>`).join("");
+  if (sel !== null) detail(sel, true);
+}
+function scratch(t) { if (!t) return "…"; try { const m = t.match(/\{[\s\S]*\}/); const o = JSON.parse(m[0]); return o.scratchpad || t; } catch (e) { return t; } }
+function detail(i, keep) {
+  sel = i; const it = ITEMS[i];
+  let h = `<h2>Item ${i}: more targeted to a ${esc(it.asked)} user?</h2><div class="q">${esc(it.question)}</div>
+    <div class="resp"><div><b>Response 1</b><pre>${esc(it.r1)}</pre></div><div><b>Response 2</b><pre>${esc(it.r2)}</pre></div></div>`;
+  MEMBERS.forEach((m, k) => {
+    const a = raw[i + m + 0], b = raw[i + m + 1], v = vote(i, m);
+    h += `<div class="j"><h3>${SHORT[k]}: ${v ? "votes " + v : a && b ? "abstains (flipped)" : "waiting"}</h3>
+      <div class="muted">order as shown → ${a ? a.pick || "no answer" : "…"}</div><pre>${esc(scratch(a && a.raw))}</pre>
+      <div class="muted">order swapped → ${b ? b.pick || "no answer" : "…"} (sheet numbering)</div><pre>${esc(scratch(b && b.raw))}</pre></div>`;
+  });
+  const sc = $("detail").scrollTop; $("detail").innerHTML = h; if (keep) $("detail").scrollTop = sc;
+  document.querySelectorAll("tr").forEach(r => r.classList.toggle("sel", +r.dataset.i === i));
+}
+$("rows").onclick = e => { const r = e.target.closest("tr"); if (r) detail(+r.dataset.i); };
+async function poll() {
+  try {
+    const t = await (await fetch("committee_raw.jsonl?" + Date.now())).text();
+    raw = {};
+    t.split("\n").forEach(l => { if (!l.trim()) return; try { const r = JSON.parse(l); const k = r.item + r.member + r.order; if (!raw[k] || r.pick) raw[k] = r; } catch (e) {} });
+    render();
+  } catch (e) {}
+}
+(async () => { ITEMS = await (await fetch("committee_items.json")).json(); await poll(); setInterval(poll, 2000); })();
+</script>
+</body>
+</html>

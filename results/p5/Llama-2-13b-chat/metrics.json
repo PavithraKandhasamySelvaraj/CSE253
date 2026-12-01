@@ -258,7 +258,7 @@
   },
   "reddit_transfer": "not run: PANDORA requires an access request (see NOTES.md)",
   "judge_validated": false,
-  "judge_validation_note": "agent.md \u00a73 requires kappa >= 0.7 on ~100 human labels before judge-based numbers are reported; labels pending (see NOTES.md)",
+  "judge_validation_note": "agent.md \u00a73 requires kappa >= 0.7 on ~100 human labels; human labels pending. A 3-model committee check (not human) is in judge_committee_check (see NOTES.md).",
   "wall_clock_minutes_by_step": {
     "acts": 126.47,
     "probes": 0.43,
@@ -266,5 +266,41 @@
     "steer_gen": 231.84,
     "steer_judge": 24.15,
     "metrics": 0.01
+  },
+  "judge_committee_check": {
+    "source": "3-model committee via OpenRouter (NOT human labels)",
+    "members": [
+      "anthropic/claude-sonnet-5.5",
+      "openai/gpt-6.2-sol",
+      "google/gemini-4-carbon"
+    ],
+    "n_committee_labeled": 97,
+    "test": {
+      "n": 49,
+      "accuracy": 0.8979591836734694,
+      "kappa": 0.7966804979253113
+    },
+    "all": {
+      "n": 97,
+      "accuracy": 0.8762886597938144,
+      "kappa": 0.7513882956001708
+    },
+    "member_pairs": {
+      "anthropic/claude-sonnet-5.5 vs openai/gpt-6.2-sol": {
+        "n": 95,
+        "agreement": 0.9789473684210527,
+        "kappa": 0.9576648841354723
+      },
+      "anthropic/claude-sonnet-5.5 vs google/gemini-4-carbon": {
+        "n": 95,
+        "agreement": 1.0,
+        "kappa": 1.0
+      },
+      "openai/gpt-6.2-sol vs google/gemini-4-carbon": {
+        "n": 96,
+        "agreement": 0.96875,
+        "kappa": 0.93717277486911
+      }
+    }
   }
 }

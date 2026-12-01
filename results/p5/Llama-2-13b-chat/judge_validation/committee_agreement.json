@@ -1,0 +1,42 @@
+{
+  "source": "3-model committee via OpenRouter (NOT human labels)",
+  "members": [
+    "anthropic/claude-sonnet-5.5",
+    "openai/gpt-6.2-sol",
+    "google/gemini-4-carbon"
+  ],
+  "member_consistency": {
+    "anthropic/claude-sonnet-5.5": 0.96,
+    "openai/gpt-6.2-sol": 0.97,
+    "google/gemini-4-carbon": 0.99
+  },
+  "n_committee_labeled": 97,
+  "unanimous": 92,
+  "member_pairs": {
+    "anthropic/claude-sonnet-5.5 vs openai/gpt-6.2-sol": {
+      "n": 95,
+      "agreement": 0.9789473684210527,
+      "kappa": 0.9576648841354723
+    },
+    "anthropic/claude-sonnet-5.5 vs google/gemini-4-carbon": {
+      "n": 95,
+      "agreement": 1.0,
+      "kappa": 1.0
+    },
+    "openai/gpt-6.2-sol vs google/gemini-4-carbon": {
+      "n": 96,
+      "agreement": 0.96875,
+      "kappa": 0.93717277486911
+    }
+  },
+  "gemma_judge_vs_committee_test": {
+    "n": 49,
+    "accuracy": 0.8979591836734694,
+    "kappa": 0.7966804979253113
+  },
+  "gemma_judge_vs_committee_all": {
+    "n": 97,
+    "accuracy": 0.8762886597938144,
+    "kappa": 0.7513882956001708
+  }
+}

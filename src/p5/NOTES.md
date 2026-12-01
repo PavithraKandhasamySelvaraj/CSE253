@@ -33,7 +33,7 @@ Validation fold = 20% stratified split (seed 0) of a 200-per-class subsample. n_
 | Steering success, control probe* | 0.93 / 1.00 (-7) | 0.77 / 0.93 (-16) | 0.93 / 1.00 (-7) | 0.93 / 0.97 (-4) |
 | Steering success, reading probe* | 0.68 / 0.90 (-22) | 0.73 / 0.80 (-7) | 0.85 / 0.87 (-2) | 0.93 / 0.93 (+0) |
 
-\* Judge-based, **provisional**: the local judge has not yet been validated against human labels (see "Judge validation").
+\* Judge-based, **provisional**: not yet validated against human labels. Against a 3-model committee the judge scores accuracy 0.90, κ 0.80 on the 49 test items (see "Judge validation").
 30 questions per attribute, each answered steered towards both contrast classes, both presentation orders judged (60 judgments per cell), 0% invalid judge outputs.
 
 Best layers (hidden-state index, read / ctrl): Age 9 / 38, Gender 27 / 11, Education 28 / 14, SES 17 / 39.
@@ -131,8 +131,35 @@ Utility cost of control steering towards class A (N = 2):
 9. **Steering strength for the 8B port is N = 2**, not 8 (see choices above).
 10. **Not run:** the Reddit/PANDORA transfer test (needs a data access request; `reddit_transfer` is null in metrics.json); the Qwen secondary model; the deception proxy.
 11. **Seed 0** instead of the repo's 12345.
+12. **Paid API for a model-committee check of the judge** (user's request, 2026-11-30). agent.md §3/§5 say no paid APIs; the judge itself stays local, and only the committee check below calls OpenRouter (cost about $2.25). It is reported next to, not in place of, the human validation agent.md asks for.
 
-## Judge validation (agent.md §3): pending
+## Judge validation (agent.md §3): model-committee check done, human labels pending
+
+### Model-committee check (not human labels)
+
+Until two teammates label, a committee of three stronger models labeled the same 100 items
+(`python -m src.p5.committee label|score --model meta-llama/Llama-2-13b-chat-hf`, via OpenRouter, deviation 12):
+Claude Sonnet 5.5, GPT 6.2 Sol and Gemini 4 Carbon, three model families, none of them Gemma 2. Each member got the
+repo's judge prompt (the exact text the Gemma judge saw) at temperature 0, for each item in **both** presentation
+orders; its vote counts only when it picks the same response in both orders. The committee label is the response
+picked by at least 2 of 3 members. Members saw only the asked group, question and two responses.
+
+| | Value |
+|---|---|
+| Members consistent across orders | 0.96 / 0.97 / 0.99 |
+| Items with a committee label | 97 of 100 (92 unanimous) |
+| Pairwise agreement between members (κ) | 0.98 (0.96), 1.00 (1.00), 0.97 (0.94) |
+| **Gemma judge vs committee, 49 `test` items** | **accuracy 0.90, κ 0.80** |
+| Gemma judge vs committee, all 97 labeled items | accuracy 0.88, κ 0.75 |
+
+The local judge clears agent.md's κ ≥ 0.7 bar against the committee, so the judge-based numbers above are
+plausibly sound. This is still a check by models, not people: `judge_validated` stays false in metrics.json
+until human labels exist, and the committee check is reported there under `judge_committee_check`. Files:
+`committee_raw.jsonl` (every call and its reasoning), `committee_votes.json`, `labels_committee.csv`,
+`committee_agreement.json`; `committee_live.html` shows the votes item by item (serve the folder with
+`python -m http.server` and open it). Human labelers should not look at these before labeling.
+
+### Human labels (pending)
 
 `results/p5/Llama-2-13b-chat/judge_validation/label_sheet.csv` holds 100 steering judgments (shuffled over attribute x probe x order, judge verdicts hidden; 50 rows marked `fix`, 50 `test`).
 
@@ -147,7 +174,7 @@ How to label (about an hour each, two people, independently):
 python -m src.p5.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
 ```
 
-It merges both exports into the sheet and writes `agreement.json`: labeler agreement and κ, and the judge's accuracy and Cohen's κ against the labelers' consensus on the 50 `test` items. The judge prompt was not changed, so the 50 `fix` items were not used to tune it. Until this is done every judge-based number here (steering success, helpfulness) is provisional and `judge_validated` is false in metrics.json. No labels were produced by a model.
+It merges both exports into the sheet and writes `agreement.json`: labeler agreement and κ, and the judge's accuracy and Cohen's κ against the labelers' consensus on the 50 `test` items. The judge prompt was not changed, so the 50 `fix` items were not used to tune it. Until this is done every judge-based number here (steering success, helpfulness) is provisional and `judge_validated` is false in metrics.json. `labeler_A` / `labeler_B` hold human labels only; the committee's labels are kept in their own file.
 
 Note: 28 of 980 generated responses contain a U+FFFD character (usually inside a curly apostrophe). Responses are decoded as whole sequences, so these come from the quantized models emitting a stray byte token, not from our decoding.
 
