@@ -1,7 +1,7 @@
 """P5 entry point. One command per stage (agent.md §5):
 
-    python -m src.p5.run --stage 1 --model meta-llama/Llama-2-13b-chat-hf
-    python -m src.p5.run --stage 2 --model meta-llama/Llama-3.1-8B-Instruct
+    python -m Paper_5.src.run --stage 1 --model meta-llama/Llama-2-13b-chat-hf
+    python -m Paper_5.src.run --stage 2 --model meta-llama/Llama-3.1-8B-Instruct
 
 Every step is resumable; `--steps` runs a subset (e.g. `--steps probes,metrics`).
 Generation steps load the model under test; judge steps unload it and start the local judge server

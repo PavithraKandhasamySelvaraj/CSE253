@@ -1,7 +1,7 @@
 """Three-model committee labels for the judge-validation sheet (a model-based stand-in until two people label).
 
-    python -m src.p5.committee label --model meta-llama/Llama-2-13b-chat-hf
-    python -m src.p5.committee score --model meta-llama/Llama-2-13b-chat-hf
+    python -m Paper_5.src.committee label --model meta-llama/Llama-2-13b-chat-hf
+    python -m Paper_5.src.committee score --model meta-llama/Llama-2-13b-chat-hf
 
 NOT the human validation agent.md §3 asks for: these are model labels, reported separately, and `judge_validated`
 stays false until two teammates label. The committee runs through OpenRouter (a paid API) on the user's request,

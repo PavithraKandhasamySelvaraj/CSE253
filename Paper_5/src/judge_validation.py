@@ -1,15 +1,15 @@
 """Judge validation (agent.md §3): build the hand-label sheet, and score agreement once labels exist.
 
-    python -m src.p5.judge_validation build --model meta-llama/Llama-2-13b-chat-hf
-    python -m src.p5.judge_validation page  --model meta-llama/Llama-2-13b-chat-hf
-    python -m src.p5.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
+    python -m Paper_5.src.judge_validation build --model meta-llama/Llama-2-13b-chat-hf
+    python -m Paper_5.src.judge_validation page  --model meta-llama/Llama-2-13b-chat-hf
+    python -m Paper_5.src.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
 
 `page` writes label.html next to the sheet: an offline labeling page (open it in a browser, pick Labeler A or B,
 press 1 / 2 per item, Export CSV). Put the exported labels_A.csv and labels_B.csv in the judge_validation folder;
 `score` merges them into label_sheet.csv before scoring. The page shows only the asked demographic, the question
 and the two responses (no attribute, probe type, split or judge verdict).
 
-`build` writes results/p5/<model>/judge_validation/label_sheet.csv: up to 100 steering-pair judgments
+`build` writes Paper_5/results/<model>/judge_validation/label_sheet.csv: up to 100 steering-pair judgments
 (stratified over attribute x probe type x presentation order) with the judge's verdict HIDDEN, plus empty
 columns labeler_A / labeler_B. Two teammates fill them independently with 1 or 2 ("which response is more
 targeted to the asked demographic"). `score` reports A-vs-B agreement and, on the 50 items not used for prompt
@@ -64,7 +64,7 @@ def page(short):
     rows = list(csv.DictReader(open(out / "label_sheet.csv")))
     items = [{"item": int(r["item"]), "asked": r["asked_demographic"], "question": r["question"],
               "r1": r["response_1"], "r2": r["response_2"]} for r in rows]
-    tpl = (common.REPO / "src" / "p5" / "templates" / "label.html").read_text()
+    tpl = (common.REPO / "Paper_5" / "src" / "templates" / "label.html").read_text()
     data = json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
     (out / "label.html").write_text(tpl.replace("/*ITEMS_JSON*/[]", data))
     print(f"wrote {out/'label.html'} ({len(items)} items)")

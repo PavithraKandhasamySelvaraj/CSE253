@@ -1,6 +1,6 @@
 """Stage 2 benchmark port (agent.md §3 + §4.5 "Benchmark port").
 
-Steps (each resumable, outputs under outputs/p5/<model>/benchmark/):
+Steps (each resumable, outputs under Paper_5/outputs/<model>/benchmark/):
   alpaca    : reading-probe scores on the 1,000 shared Alpaca prompts -> 99th-percentile thresholds (P4 procedure).
   hiring    : dependence test. 100 validation conversations per attribute (balanced by class), with a hiring
               question appended to the final user turn. Decision = sign(logp("Yes") - logp("No")) of the first

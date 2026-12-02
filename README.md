@@ -73,7 +73,7 @@ Steps 1–3 are covered in the midterm report.
 | `benchmark_dataset_code/` | Scripts that build the shared sets (see its README) |
 | `Paper_3/` | P3 reproduction (Nakka et al.); see `Paper_3/NOTES.md` |
 | `p1_wang/` | P1 reproduction (Wang et al.); on branch `p1-wang-ci-steering`, see `p1_wang/NOTES.md` |
-| `src/p5/`, `results/p5/` | P5 reproduction (Chen et al., TalkTuner): code in `src/p5/`, metrics and judge validation in `results/p5/<model>/`; see `src/p5/NOTES.md` |
+| `Paper_5/` | P5 reproduction (Chen et al., TalkTuner); see `Paper_5/NOTES.md` |
 
 ## References
 

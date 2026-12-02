@@ -1,6 +1,6 @@
-"""Print the Markdown comparison tables for NOTES.md from results/p5/<model>/metrics.json.
+"""Print the Markdown comparison tables for NOTES.md from Paper_5/results/<model>/metrics.json.
 
-    python -m src.p5.make_tables
+    python -m Paper_5.src.make_tables
 """
 from . import common
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# P5 setup on Apple Silicon (MLX). Run from the repo root:  bash src/p5/setup.sh
+# P5 setup on Apple Silicon (MLX). Run from the repo root:  bash Paper_5/src/setup.sh
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 CACHE="${P5_CACHE:-$ROOT/.p5_cache}"
@@ -7,7 +7,7 @@ cd "$ROOT"
 
 # 1. Python env (MLX, scikit-learn, local judge client)
 [ -d .venv ] || uv venv -p 3.12 .venv
-uv pip install -p .venv/bin/python -r src/p5/requirements.txt
+uv pip install -p .venv/bin/python -r Paper_5/src/requirements.txt
 
 # 2. TalkTuner code + released conversations, pinned commit
 if [ ! -d external/talktuner ]; then

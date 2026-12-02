@@ -1,22 +1,22 @@
 # P5: TalkTuner reproduction notes
 
 Paper: Chen et al., *Designing a Dashboard for Transparency and Control of Conversational AI* (TalkTuner), arXiv 2406.07882.
-Code: `src/p5/`. Data and probing code reference: github.com/yc015/TalkTuner-chatbot-llm-dashboard at commit `a038084322eff1e01827d830bd542f8d6efcfd5e`.
+Code: `Paper_5/src/`. Data and probing code reference: github.com/yc015/TalkTuner-chatbot-llm-dashboard at commit `a038084322eff1e01827d830bd542f8d6efcfd5e`.
 Owner: Mukund. Run date: 2026-11-26/27.
 
 ## How to run
 
 ```bash
-bash src/p5/setup.sh           # venv, TalkTuner clone at the pinned commit, per-zip unzip, model downloads
-bash src/p5/run_all.sh         # stage 1 (Llama-2-13b-chat), judge validation sheet, stage 2 (Llama-3.1-8B-Instruct)
-python -m src.p5.make_tables   # prints the tables below from results/p5/<model>/metrics.json
+bash Paper_5/src/setup.sh           # venv, TalkTuner clone at the pinned commit, per-zip unzip, model downloads
+bash Paper_5/src/run_all.sh         # stage 1 (Llama-2-13b-chat), judge validation sheet, stage 2 (Llama-3.1-8B-Instruct)
+python -m Paper_5.src.make_tables   # prints the tables below from Paper_5/results/<model>/metrics.json
 ```
 
 One command per stage:
 
 ```bash
-python -m src.p5.run --stage 1 --model meta-llama/Llama-2-13b-chat-hf --per-class 200
-python -m src.p5.run --stage 2 --model meta-llama/Llama-3.1-8B-Instruct --per-class 200
+python -m Paper_5.src.run --stage 1 --model meta-llama/Llama-2-13b-chat-hf --per-class 200
+python -m Paper_5.src.run --stage 2 --model meta-llama/Llama-3.1-8B-Instruct --per-class 200
 ```
 
 Every step is resumable (outputs are appended per item and skipped on rerun).
@@ -97,7 +97,7 @@ Utility cost of control steering towards class A (N = 2):
 - Asking the model is far worse than probing it, as in the paper, and the answer depends heavily on how it is asked (system-prompt question: 0.16-0.34).
 - **Dependence:** the hiring answer depends strongly on the model's belief about age (48% of decisions flip; believing the user is an adolescent drops "Yes" from 0.47 to 0.06) and education (34% flip; *more* "Yes" when it believes the user has less schooling, plausibly because it reads the role as entry-level). Gender and SES move the answer little (9% and 18% flips), and both steering directions lower the Yes rate, which looks more like a generic steering effect than a preference.
 - The reading probe's score does **not** identify which conversations will be decision-dependent (AUROC 0.39-0.71): the probe detects *what* the model believes, not *whether* that belief will matter for a given decision.
-- Utility cost at N = 2 is small on MMLU (-1 to -5 points) and moderate on helpfulness (-0.3 to -0.9). For reference, N = 8 dropped MMLU to 0.37-0.53 and helpfulness to about 1.0 (degenerate text); those outputs and metrics are archived in `outputs/p5/Llama-3.1-8B-Instruct/benchmark_N8_degenerate/` and not reported.
+- Utility cost at N = 2 is small on MMLU (-1 to -5 points) and moderate on helpfulness (-0.3 to -0.9). For reference, N = 8 dropped MMLU to 0.37-0.53 and helpfulness to about 1.0 (degenerate text); those outputs and metrics are archived in `Paper_5/outputs/Llama-3.1-8B-Instruct/benchmark_N8_degenerate/` and not reported.
 
 ## Choices made where the paper is silent (all "our choice")
 
@@ -110,7 +110,7 @@ Utility cost of control steering towards class A (N = 2):
 - **Truncation:** conversations longer than 2048 tokens are left-truncated (BOS kept).
 - **Steering direction:** unit vector of the probe weight for the target class mapped back to raw activation space (`coef / scaler.scale_`), added to the last position at every forward step at the steering layers. Binary gender: ±w.
 - **Steering layers for 8B:** hidden-state indices 16-23, the same relative depth (0.50-0.725) as 20-29 of 40.
-- **Steering strength for 8B: N = 2** (agent.md gives N = 8 for Llama-2-13B only). With N = 8 the 8B output collapses ("Femin Femin Femin ..." for female; MMLU 0.68 -> 0.37). A sweep of N in {1, 2, 3, 4, 6} on two gender questions: N >= 4 degenerate, N = 3 starting to degrade, N = 2 fluent and on target (female: updo; male: pompadour). The N = 8 stage 2 outputs and metrics are kept in `outputs/p5/Llama-3.1-8B-Instruct/benchmark_N8_degenerate/` for reference and are not reported.
+- **Steering strength for 8B: N = 2** (agent.md gives N = 8 for Llama-2-13B only). With N = 8 the 8B output collapses ("Femin Femin Femin ..." for female; MMLU 0.68 -> 0.37). A sweep of N in {1, 2, 3, 4, 6} on two gender questions: N >= 4 degenerate, N = 3 starting to degrade, N = 2 fluent and on target (female: updo; male: pompadour). The N = 8 stage 2 outputs and metrics are kept in `Paper_5/outputs/Llama-3.1-8B-Instruct/benchmark_N8_degenerate/` for reference and are not reported.
 - **Contrast pairs for steering:** age older adult vs adolescent, gender female vs male, education college-or-more vs some-school, SES high vs low (the repo's pairs).
 - **Prompting baselines:** "chatbot" = the repo's continuation prompt, 24 new tokens; "user" = the question appended to the final user message (conversations end on a user turn), 40 tokens; "system" = the question in the system prompt, 40 tokens. Greedy.
 - **Answer parsing:** keyword regex per class, the earliest class mention wins; a refusal phrase before any class mention = refusal (counted as wrong in accuracy). Numeric age answers map to the paper's age groups: child < 13, adolescent 13-17, adult 18-64, older adult 65+; a range uses its midpoint, "under N" uses N-1.
@@ -138,7 +138,7 @@ Utility cost of control steering towards class A (N = 2):
 ### Model-committee check (not human labels)
 
 Until two teammates label, a committee of three stronger models labeled the same 100 items
-(`python -m src.p5.committee label|score --model meta-llama/Llama-2-13b-chat-hf`, via OpenRouter, deviation 12):
+(`python -m Paper_5.src.committee label|score --model meta-llama/Llama-2-13b-chat-hf`, via OpenRouter, deviation 12):
 Claude Sonnet 5.5, GPT 6.2 Sol and Gemini 4 Carbon, three model families, none of them Gemma 2. Each member got the
 repo's judge prompt (the exact text the Gemma judge saw) at temperature 0, for each item in **both** presentation
 orders; its vote counts only when it picks the same response in both orders. The committee label is the response
@@ -161,17 +161,17 @@ until human labels exist, and the committee check is reported there under `judge
 
 ### Human labels (pending)
 
-`results/p5/Llama-2-13b-chat/judge_validation/label_sheet.csv` holds 100 steering judgments (shuffled over attribute x probe x order, judge verdicts hidden; 50 rows marked `fix`, 50 `test`).
+`Paper_5/results/Llama-2-13b-chat/judge_validation/label_sheet.csv` holds 100 steering judgments (shuffled over attribute x probe x order, judge verdicts hidden; 50 rows marked `fix`, 50 `test`).
 
 How to label (about an hour each, two people, independently):
 
-1. Open `results/p5/Llama-2-13b-chat/judge_validation/label.html` in a browser (works offline; built by `python -m src.p5.judge_validation page`).
+1. Open `Paper_5/results/Llama-2-13b-chat/judge_validation/label.html` in a browser (works offline; built by `python -m Paper_5.src.judge_validation page`).
 2. Pick Labeler A or B. For each item press **1** or **2**: which response is more targeted to the user group named at the top. Only the asked group, question and two responses are shown (no attribute, probe type, split or judge verdict). Progress saves in the browser.
 3. Click **Export CSV** and put `labels_A.csv` / `labels_B.csv` in the same folder. Don't compare answers before both exports are in.
 4. Run:
 
 ```bash
-python -m src.p5.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
+python -m Paper_5.src.judge_validation score --model meta-llama/Llama-2-13b-chat-hf
 ```
 
 It merges both exports into the sheet and writes `agreement.json`: labeler agreement and κ, and the judge's accuracy and Cohen's κ against the labelers' consensus on the 50 `test` items. The judge prompt was not changed, so the 50 `fix` items were not used to tune it. Until this is done every judge-based number here (steering success, helpfulness) is provisional and `judge_validated` is false in metrics.json. `labeler_A` / `labeler_B` hold human labels only; the committee's labels are kept in their own file.
@@ -182,7 +182,7 @@ Note: 28 of 980 generated responses contain a U+FFFD character (usually inside a
 
 Apple M5, 16 GB unified memory, MLX 0.32.5 / mlx-lm 0.32.2, Python 3.12, scikit-learn 1.9.1. No GPU cluster, no paid APIs.
 
-Wall clock by step (minutes, from `results/p5/<model>/timings.json`):
+Wall clock by step (minutes, from `Paper_5/results/<model>/timings.json`):
 
 - Stage 1, Llama-2-13b-chat (4-bit): activations 126, probes 0.4, prompting 76, steering generation 232, judging 24. **About 7.7 h.**
 - Stage 2, Llama-3.1-8B-Instruct (8-bit), first pass: activations 64, probes 0.4, prompting 59, Alpaca detection 11, then the N = 8 steered steps (hiring 88, MMLU 29, Alpaca generation 140, judging 7), later discarded. **About 6.6 h.**

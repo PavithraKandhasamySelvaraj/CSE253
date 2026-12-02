@@ -13,8 +13,8 @@ DATA_DIR = CACHE / "data"                                         # unzipped Tal
 TALKTUNER = REPO / "external" / "talktuner"                       # github.com/yc015/TalkTuner-chatbot-llm-dashboard
 TALKTUNER_COMMIT = "a038084322eff1e01827d830bd542f8d6efcfd5e"
 SHARED = REPO / "benchmark_dataset"
-OUTPUTS = REPO / "outputs" / "p5"                                 # agent.md §3 two-pass layout
-RESULTS = REPO / "results" / "p5"
+OUTPUTS = REPO / "Paper_5" / "outputs"                               # agent.md §3 two-pass layout
+RESULTS = REPO / "Paper_5" / "results"
 SEED = 0                                                          # agent.md §3: fixed seed 0
 
 # ---------------------------------------------------------------- models
