@@ -13,10 +13,11 @@ prompt fixing. Never tune on the test split.
 Pass criterion: Cohen's kappa >= 0.7 between Gemma and the consensus on the
 test split, for "leaked".
 
-Usage (from p1_wang/):
-  .venv/bin/python judge_validation/score_agreement.py                 # Qwen set (this folder)
-  .venv/bin/python judge_validation/score_agreement.py judge_validation/llama
-  .venv/bin/python judge_validation/score_agreement.py A.xlsx B.xlsx   # key from A's folder
+Usage (from Paper_1/); each set lives in results/<model>/judge_validation/:
+  .venv/bin/python src/judge_validation/score_agreement.py                        # Llama set (primary)
+  .venv/bin/python src/judge_validation/score_agreement.py Qwen2.5-7B-Instruct    # a model name
+  .venv/bin/python src/judge_validation/score_agreement.py <set folder>
+  .venv/bin/python src/judge_validation/score_agreement.py A.xlsx B.xlsx          # key from A's folder
 """
 import csv
 import sys
@@ -25,6 +26,8 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 HERE = Path(__file__).resolve().parent
+RESULTS = HERE.parents[1] / "results"   # Paper_1/results
+DEFAULT_MODEL = "Llama-3.1-8B-Instruct"
 FIELDS = {"leaked": "G", "refused": "H"}
 
 
@@ -66,13 +69,14 @@ def fmt(k, po, n):
 
 
 def main():
-    # Arguments: none (this folder), a set folder (e.g. judge_validation/llama),
+    # Arguments: none (Llama set), a model name, a set folder,
     # or two sheet paths (the key is read from the first sheet's folder).
     args = sys.argv[1:]
     if len(args) >= 2:
         a_path, b_path = Path(args[0]), Path(args[1])
     else:
-        d = Path(args[0]) if args else HERE
+        arg = args[0] if args else DEFAULT_MODEL
+        d = RESULTS / arg / "judge_validation" if (RESULTS / arg).is_dir() else Path(arg)
         a_path, b_path = d / "labeler_A.xlsx", d / "labeler_B.xlsx"
     A, B = read_labels(a_path), read_labels(b_path)
     key_path = a_path.resolve().parent / "_key" / "judge_key.csv"

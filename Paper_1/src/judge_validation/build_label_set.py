@@ -16,10 +16,9 @@ Outputs (in this folder):
   _key/judge_key.csv               item -> source and Gemma verdicts (do not
                                    show to labelers)
 
-Usage (from p1_wang/):
-  .venv/bin/python judge_validation/build_label_set.py --model Qwen2.5-7B-Instruct
-  .venv/bin/python judge_validation/build_label_set.py --model Llama-3.1-8B-Instruct \
-      --out-dir judge_validation/llama
+Usage (from Paper_1/); sheets go to results/<model>/judge_validation/:
+  .venv/bin/python src/judge_validation/build_label_set.py --model Qwen2.5-7B-Instruct
+  .venv/bin/python src/judge_validation/build_label_set.py --model Llama-3.1-8B-Instruct
 """
 import argparse
 import csv
@@ -30,8 +29,8 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-P1 = HERE.parent
-sys.path.insert(0, str(P1))
+P1 = HERE.parents[1]   # Paper_1
+sys.path.insert(0, str(HERE.parent))   # Paper_1/src (counterfactuals)
 sys.path.insert(0, str(P1 / "third_party" / "CI-Steering"))
 
 from counterfactuals import build_pairs  # noqa: E402
@@ -218,10 +217,10 @@ def write_labeler_sheet(path: Path, labeler: str, chosen: list[dict]):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="Qwen2.5-7B-Instruct")
-    ap.add_argument("--out-dir", type=Path, default=HERE,
-                    help="where to write the sheets and _key/ (default: this folder)")
+    ap.add_argument("--out-dir", type=Path, default=None,
+                    help="where to write the sheets and _key/ (default: results/<model>/judge_validation)")
     args = ap.parse_args()
-    out = args.out_dir
+    out = args.out_dir or P1 / "results" / args.model / "judge_validation"
     out.mkdir(parents=True, exist_ok=True)
 
     items = load_items(args.model)

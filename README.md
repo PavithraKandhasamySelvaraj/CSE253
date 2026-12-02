@@ -71,8 +71,8 @@ Steps 1–3 are covered in the midterm report.
 |---|---|
 | `benchmark_dataset/` | Shared, identical-for-everyone pieces: Alpaca calibration set, MMLU utility subset, `judge.py` and `shared_judge_config.json` |
 | `benchmark_dataset_code/` | Scripts that build the shared sets (see its README) |
+| `Paper_1/` | P1 reproduction (Wang et al.); see `Paper_1/NOTES.md` |
 | `Paper_3/` | P3 reproduction (Nakka et al.); see `Paper_3/NOTES.md` |
-| `p1_wang/` | P1 reproduction (Wang et al.); on branch `p1-wang-ci-steering`, see `p1_wang/NOTES.md` |
 | `Paper_5/` | P5 reproduction (Chen et al., TalkTuner); see `Paper_5/NOTES.md` |
 
 ## References

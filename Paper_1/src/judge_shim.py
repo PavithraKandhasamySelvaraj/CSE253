@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = Path(__file__).resolve().parents[2]   # Paper_1/src -> repo root
 SHARED_DIR = REPO_ROOT / "benchmark_dataset"
 
 

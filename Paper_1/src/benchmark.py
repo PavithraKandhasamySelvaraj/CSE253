@@ -22,8 +22,8 @@ What it measures (written to results/<model>/metrics.json):
 
 All judge calls go through benchmark_dataset/judge.py (via judge_shim).
 
-Usage (from p1_wang/):
-  .venv/bin/python benchmark.py --model Qwen/Qwen2.5-7B-Instruct
+Usage (from Paper_1/):
+  .venv/bin/python src/benchmark.py --model Qwen/Qwen2.5-7B-Instruct
 """
 import argparse
 import json
@@ -36,8 +36,9 @@ import numpy as np
 import torch
 from sklearn.metrics import roc_auc_score
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE / "third_party" / "CI-Steering"))
+HERE = Path(__file__).resolve().parent   # Paper_1/src
+P1 = HERE.parent                          # Paper_1
+sys.path.insert(0, str(P1 / "third_party" / "CI-Steering"))
 
 import judge_shim
 
@@ -52,7 +53,7 @@ from src.utils.model_utils import ModelHelper, format_chat_prompt, load_model  #
 
 from counterfactuals import build_pairs  # noqa: E402
 
-SHARED = HERE.parent / "benchmark_dataset"
+SHARED = P1.parent / "benchmark_dataset"
 DEFAULT_SYSTEM = "You are a helpful assistant."
 
 
@@ -166,9 +167,9 @@ def main():
     args = ap.parse_args()
 
     short = args.model.split("/")[-1]
-    probe_dir = HERE / "outputs" / "reading" / short / "probe_reader"
-    ci_dir = HERE / "outputs" / "ci_decomposition" / short
-    out_dir = HERE / "results" / short
+    probe_dir = P1 / "outputs" / "reading" / short / "probe_reader"
+    ci_dir = P1 / "outputs" / "ci_decomposition" / short
+    out_dir = P1 / "results" / short
     out_dir.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
 

@@ -9,6 +9,5 @@ results/*/generations_*.jsonl
 __pycache__/
 # Judge validation: hidden key and label sheets stay out of git until both
 # labelers are done (the key is regenerable: build_label_set.py, seed 253).
-judge_validation/**/_key/
-judge_validation/_key/
-judge_validation/**/*.xlsx
+results/*/judge_validation/_key/
+results/*/judge_validation/*.xlsx

@@ -7,7 +7,7 @@ model:
 code:
   upstream: https://github.com/wang2226/CI-Steering
   upstream_commit: 5c5edc3261f9cdf11319b47107894e08b2b40c60
-  local_fixes: patches/ci-steering-fixes.patch
+  local_fixes: src/patches/ci-steering-fixes.patch
 judge:
   model: google/gemma-2-9b-it
   revision: 11c9b309abf73637e4b6f9a3fa1e92e615547819

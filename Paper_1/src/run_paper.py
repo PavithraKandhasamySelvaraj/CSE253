@@ -2,14 +2,14 @@
 Runs one of the paper's scripts unchanged, with the judge routed to the
 team's shared judge (see judge_shim.py).
 
-Usage (from p1_wang/):
-    .venv/bin/python run_paper.py <script> [script args...]
+Usage (from Paper_1/):
+    .venv/bin/python src/run_paper.py <script> [script args...]
 e.g.
-    .venv/bin/python run_paper.py extract_activations --model Qwen/Qwen2.5-7B-Instruct
+    .venv/bin/python src/run_paper.py extract_activations --model Qwen/Qwen2.5-7B-Instruct
 
 <script> is a file name in third_party/CI-Steering/src without ".py".
 Relative paths in the paper's scripts (data/, outputs/) resolve against
-p1_wang/, so run this from p1_wang/.
+Paper_1/, so run this from Paper_1/.
 """
 import runpy
 import sys
@@ -18,7 +18,7 @@ from pathlib import Path
 import compat
 import judge_shim
 
-PAPER_SRC = Path(__file__).resolve().parent / "third_party" / "CI-Steering" / "src"
+PAPER_SRC = Path(__file__).resolve().parent.parent / "third_party" / "CI-Steering" / "src"
 
 
 def main():

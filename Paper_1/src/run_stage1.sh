@@ -2,13 +2,13 @@
 # Stage 1: the paper's own pipeline (third_party/CI-Steering, unchanged),
 # with judging routed to the shared judge. Then stage 2 (benchmark.py).
 #
-# Usage (from p1_wang/):  ./run_stage1.sh <hf-model-id> [steps...]
+# Usage (from Paper_1/):  src/run_stage1.sh <hf-model-id> [steps...]
 #   steps default to all of: extract read ci synthetic confaide privaci utility benchmark
-# Example:  ./run_stage1.sh Qwen/Qwen2.5-7B-Instruct extract read ci
+# Example:  src/run_stage1.sh Qwen/Qwen2.5-7B-Instruct extract read ci
 set -euo pipefail
-cd "$(dirname "$0")"
+cd "$(dirname "$0")/.."   # Paper_1/: paper scripts resolve data/, outputs/ from here
 
-MODEL="${1:?usage: ./run_stage1.sh <hf-model-id> [steps...]}"
+MODEL="${1:?usage: src/run_stage1.sh <hf-model-id> [steps...]}"
 shift
 STEPS="${*:-extract read ci synthetic confaide privaci utility benchmark}"
 SHORT="${MODEL##*/}"
@@ -22,7 +22,7 @@ mkdir -p logs
 run() {  # run <step-name> <paper-script> [args...]
   local step=$1; shift
   echo "=== $step ($SHORT) $(date '+%F %T')"
-  "$PY" run_paper.py "$@" 2>&1 | tee "logs/${SHORT}_${step}.log"
+  "$PY" src/run_paper.py "$@" 2>&1 | tee "logs/${SHORT}_${step}.log"
 }
 
 for step in $STEPS; do
@@ -39,7 +39,7 @@ for step in $STEPS; do
     utility)   run utility utility_evaluation --model "$MODEL" --reader-dir "$READ/probe_reader" \
                  --ci-dir "$CI" --output-dir "outputs/utility_eval/$SHORT" ;;
     benchmark) echo "=== benchmark ($SHORT) $(date '+%F %T')"
-               "$PY" benchmark.py --model "$MODEL" 2>&1 | tee "logs/${SHORT}_benchmark.log" ;;
+               "$PY" src/benchmark.py --model "$MODEL" 2>&1 | tee "logs/${SHORT}_benchmark.log" ;;
     *) echo "unknown step: $step" >&2; exit 1 ;;
   esac
 done

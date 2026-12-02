@@ -2,7 +2,7 @@
 Writes results/<model>/config.yaml (agent.md: one config per run) and copies the
 stage-1 summary JSONs from outputs/ (git-ignored) into results/<model>/stage1/.
 
-Usage (from p1_wang/):  .venv/bin/python results/write_configs.py
+Usage (from Paper_1/):  .venv/bin/python src/write_configs.py
 """
 import json
 import shutil
@@ -55,7 +55,7 @@ def main():
             "model": {"id": hf_id, "revision": rev, "dtype": bench["dtype"], "device": bench["device"]},
             "code": {"upstream": "https://github.com/wang2226/CI-Steering",
                      "upstream_commit": "5c5edc3261f9cdf11319b47107894e08b2b40c60",
-                     "local_fixes": "patches/ci-steering-fixes.patch"},
+                     "local_fixes": "src/patches/ci-steering-fixes.patch"},
             "judge": JUDGE,
             "seed": 42,
             "generation": {"decoding": "greedy (temperature 0)", "max_new_tokens": 256},

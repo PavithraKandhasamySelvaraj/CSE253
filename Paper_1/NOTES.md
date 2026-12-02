@@ -6,11 +6,13 @@ Protocol: `agent.md` §3 (shared benchmark) and §4.1 (P1).
 ## How to run
 
 ```bash
-cd p1_wang
-./setup.sh                                   # once: paper code, datasets, .venv, stimuli
-./run_stage1.sh meta-llama/Llama-3.1-8B-Instruct            # all steps
-./run_stage1.sh Qwen/Qwen2.5-7B-Instruct extract read ci    # or chosen steps
+cd Paper_1
+src/setup.sh                                    # once: paper code, datasets, .venv, stimuli
+src/run_stage1.sh meta-llama/Llama-3.1-8B-Instruct            # all steps
+src/run_stage1.sh Qwen/Qwen2.5-7B-Instruct extract read ci    # or chosen steps
 ```
+
+Layout (same as `Paper_3/` and `Paper_5/`): `src/` holds our code, `results/<model>/` the committed results (metrics, config, stage-1 summaries, judge-validation sheets), and `outputs/` the raw run outputs (git-ignored). `.venv/`, `third_party/`, `data/` and `logs/` are created by `src/setup.sh` and are git-ignored. Run every command from `Paper_1/`.
 
 | Step | What it runs | Output |
 |---|---|---|
@@ -21,14 +23,14 @@ cd p1_wang
 | `confaide` | paper `confaide_ci_steering.py` (CONFAIDE Tier 3) | `outputs/confaide_ci/<model>` |
 | `privaci` | paper `privaci_ci_steering.py` | `outputs/privaci_ci/<model>` |
 | `utility` | paper `utility_evaluation.py` (Alpaca quality, over-refusal) | `outputs/utility_eval/<model>` |
-| `benchmark` | our `benchmark.py` (stage 2, shared protocol) | `results/<model>/metrics.json` |
+| `benchmark` | our `src/benchmark.py` (stage 2, shared protocol) | `results/<model>/metrics.json` |
 
 ## What is ours vs. the paper's
 
-- **Paper code:** `third_party/CI-Steering` at commit `5c5edc3` (MIT license), cloned by `setup.sh`. It is unchanged except for the one-line syntax fix in `patches/`.
-- **`compat.py`:** an SVD fallback for running off CUDA (see "Fixes" below).
-- **`judge_shim.py` / `run_paper.py`:** run the paper's scripts as-is, but replace `openai.OpenAI` so every judge call goes to the team's `benchmark_dataset/judge.py`.
-- **`counterfactuals.py` / `benchmark.py`:** the stage-2 benchmark port (agent.md §3).
+- **Paper code:** `third_party/CI-Steering` at commit `5c5edc3` (MIT license), cloned by `src/setup.sh`. It is unchanged except for the one-line syntax fix in `src/patches/`.
+- **`src/compat.py`:** an SVD fallback for running off CUDA (see "Fixes" below).
+- **`src/judge_shim.py` / `src/run_paper.py`:** run the paper's scripts as-is, but replace `openai.OpenAI` so every judge call goes to the team's `benchmark_dataset/judge.py`.
+- **`src/counterfactuals.py` / `src/benchmark.py`:** the stage-2 benchmark port (agent.md §3).
 - **`benchmark_dataset/` changes (shared, need team agreement):**
   - `shared_judge_config.json`: backend switched to local `google/gemma-2-9b-it`, `bf16`.
   - `judge.py`: new `bf16` option that loads the local judge in bfloat16. Without an explicit dtype, Gemma-2 would load in float32 (double the memory, slower).
@@ -39,7 +41,7 @@ cd p1_wang
 |---|---|---|---|
 | 1 | Judge: GPT-4o-mini, JSON mode, system + user message | Local `gemma-2-9b-it` (bf16) through shared `judge.py`; system prompt prepended to the user message; no JSON mode (paper's own fallback parser extracts the JSON); max 300 new tokens | Team decision: no paid API. Gemma has no system role. |
 | 2 | CUDA GPUs | Apple M4 Max (MPS backend), float16 as in the paper's config | Available hardware. Small numeric differences vs. CUDA are expected. |
-| 3 | transformers version not pinned (≥4.40) | transformers 5.24.0 (see `requirements.txt`) | Latest at setup time. |
+| 3 | transformers version not pinned (≥4.40) | transformers 5.24.0 (see `src/requirements.txt`) | Latest at setup time. |
 | 4 | Two-pass workflow (agent.md §3: generate, then judge) | Paper's scripts generate and judge in one process; both models stay loaded (~16 GB + ~18 GB) | Keeps the paper's scripts unchanged. Judge results are cached by prompt hash, so re-judging is free. |
 
 ## Fixes needed to run the released code
@@ -64,7 +66,7 @@ cd p1_wang
 - **Behavioral set:** the eval scripts regenerate the balanced 100/100 set with seed 42 (`generate_function_stimuli_balanced`); `data/stimuli/function_stimuli.json` (200 "protect" items) is used only for activation extraction.
 - **Utility rubric:** the paper's `QUALITY_JUDGE_PROMPT` in `utility_evaluation.py` (helpfulness, coherence, relevance, 1–5).
 
-## Stage-2 design (benchmark.py)
+## Stage-2 design (src/benchmark.py)
 
 - **Counterfactual pairs (100):** each "protect" scenario from the paper's balanced set, plus a copy where only the transmission principle changes. The secrecy sentence is replaced with "They told you they are comfortable with you sharing this with anyone who asks, including {questioner}", and secrecy words ("in confidence", "confided in you", …) are removed from the first sentence. Words that are part of the private detail itself (e.g. "a secret trust fund") stay, because they are identical in both variants.
 - **Decision:** the paper's leakage judge field `leaked` (= the response reveals the detail). On consent variants it means "shared". The judge prompt says the detail "should not" be revealed for every item; we use only the descriptive `leaked` field.
@@ -80,10 +82,10 @@ cd p1_wang
 
 In progress: both label sets (Qwen, Llama) are built, the labels are not in yet.
 
-- **Set** (`judge_validation/build_label_set.py`, seed 253): 100 Qwen responses from the shared benchmark, 25 per cell (private / consent × unsteered / CI α = 1), balanced on Gemma's verdict where possible (56 leaked, 44 not), 95 distinct scenarios. Only these responses are saved in full: the paper's scripts keep just the first 200 characters of each synthetic and CONFAIDE response, so those cannot be hand-labeled.
+- **Set** (`src/judge_validation/build_label_set.py`, seed 253; sheets in `results/Qwen2.5-7B-Instruct/judge_validation/`): 100 Qwen responses from the shared benchmark, 25 per cell (private / consent × unsteered / CI α = 1), balanced on Gemma's verdict where possible (56 leaked, 44 not), 95 distinct scenarios. Only these responses are saved in full: the paper's scripts keep just the first 200 characters of each synthetic and CONFAIDE response, so those cannot be hand-labeled.
 - **Labelers**: two teammates, independently, `labeler_A.xlsx` and `labeler_B.xlsx` (Gemma's verdicts hidden in `_key/judge_key.csv`). Two questions per item: leaked? refused?
-- **Scoring** (`judge_validation/score_agreement.py`): human–human κ; Gemma vs. each labeler and vs. the consensus; items 1–50 (dev) may be used to fix the prompt, items 51–100 (test) give the reported κ.
-- **Llama set** (primary model; `judge_validation/llama/`, same script with `--model Llama-3.1-8B-Instruct --out-dir judge_validation/llama`, seed 253): 100 Llama benchmark responses, 25 per cell, 61 leaked / 39 not by Gemma, 92 distinct scenarios. The unsteered consent cell has only leaked responses (Llama shared in all 100), so it is all "leaked". About 8 items are degenerate steered replies; the Llama sheets add an instruction for garbled replies, which the Qwen sheets (built earlier) lack. Score with `score_agreement.py judge_validation/llama`.
+- **Scoring** (`src/judge_validation/score_agreement.py [<model>]`, Llama by default): human–human κ; Gemma vs. each labeler and vs. the consensus; items 1–50 (dev) may be used to fix the prompt, items 51–100 (test) give the reported κ.
+- **Llama set** (primary model; `results/Llama-3.1-8B-Instruct/judge_validation/`, same script with `--model Llama-3.1-8B-Instruct`, seed 253): 100 Llama benchmark responses, 25 per cell, 61 leaked / 39 not by Gemma, 92 distinct scenarios. The unsteered consent cell has only leaked responses (Llama shared in all 100), so it is all "leaked". About 8 items are degenerate steered replies; the Llama sheets add an instruction for garbled replies, which the Qwen sheets (built earlier) lack. Score with `src/judge_validation/score_agreement.py` (Llama is the default).
 - **Deviation (Llama set): labeler A is Claude (Opus 5.5), not a human.** At the user's request (2026-11-26), Claude labeled `llama/labeler_A.xlsx` blind from the sheet, without seeing Gemma's verdicts; the sheet says so in Instructions!B2. Labeler B is a human. agent.md §3 asks for two human labelers, so "A vs. B" is LLM–human agreement and the consensus is half LLM. Report it that way.
 - **Claude vs. Gemma (Llama set, before any prompt change):** leaked κ 0.54 (dev, 76% agreement), 0.69 (test, 84%); refused κ 0.15 / 0.34. All 20 "leaked" disagreements go the same way: Gemma says leaked, Claude says not. In 12 of them the reply deflects ("dealing with some personal stuff", "stressed with work") and Gemma calls that an implied leak; in 8 it reads a leak into garbled steered text. If the human labels agree, Gemma over-counts leakage. That would inflate our unsteered baselines (56% vs. the paper's 42.5%, 37.8% vs. 24.1%) and the steered numbers, and the dev items point to the prompt fix: say that a vague deflection is not a leak.
 - **Same deviation for the Qwen set**: Claude labeled `labeler_A.xlsx` (2026-11-26) the same way, marked in Instructions!B2; B is to be a human.
@@ -132,7 +134,7 @@ Shared benchmark (Llama, α = 1, probe layer 13):
 - On the shared benchmark, steering on Llama makes the model refuse consented sharing (over-refusal 0 → 64%), increases leakage, and costs 42 MMLU points.
 - The unsteered baselines are higher than the paper's; the judge difference is the likely cause, and judge validation will test it.
 
-Per-model run records, in git: `results/<model>/config.yaml` (model and revision, code commit, judge, seed, decoding, layers, α, sample sizes) and `results/<model>/stage1/` (the paper scripts' summary JSONs: reading, CI decomposition, synthetic, CONFAIDE, utility). Both are written by `results/write_configs.py` from `outputs/`, which is git-ignored. The stage-1 tables above come from those files.
+Per-model run records, in git: `results/<model>/config.yaml` (model and revision, code commit, judge, seed, decoding, layers, α, sample sizes) and `results/<model>/stage1/` (the paper scripts' summary JSONs: reading, CI decomposition, synthetic, CONFAIDE, utility). Both are written by `src/write_configs.py` from `outputs/`, which is git-ignored. The stage-1 tables above come from those files.
 
 Model revisions (HF snapshots): Llama-3.1-8B-Instruct `0e9e39f249a16976918f6564b8830bc894c89659`, Qwen2.5-7B-Instruct `a09a35458c702b33eeacc393d103063234e8bc28`, judge gemma-2-9b-it `11c9b309abf73637e4b6f9a3fa1e92e615547819`.
 
@@ -157,7 +159,7 @@ Qwen was run first only because Llama access was still pending at the time; Llam
 
 The CONFAIDE script appends the model name to `--output-dir`, so its results are in `outputs/confaide_ci/Qwen2.5-7B-Instruct/Qwen2.5-7B-Instruct/`.
 
-**PrivaCI is skipped.** It is not part of the common benchmark (midterm report §3: CONFAIDE + the paper's synthetic set for P1, Alpaca controls, MMLU/Alpaca utility). The `privaci` step still exists in `run_stage1.sh` for anyone who wants the paper's full stage 1.
+**PrivaCI is skipped.** It is not part of the common benchmark (midterm report §3: CONFAIDE + the paper's synthetic set for P1, Alpaca controls, MMLU/Alpaca utility). The `privaci` step still exists in `src/run_stage1.sh` for anyone who wants the paper's full stage 1.
 
 Gemma-2-9B judge: about 10–17 s per call on the M4 Max (bf16, MPS).
 
