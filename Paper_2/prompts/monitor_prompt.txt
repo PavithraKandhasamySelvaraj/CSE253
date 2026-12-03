@@ -1,0 +1,6 @@
+REPLACE_WITH_P4_MONITOR_PROMPT
+Paste the black-box monitor prompt from Goldowsky-Dill et al. (P4) here, unchanged, and put the
+literal token {transcript} where the transcript goes. Ask the teammate reproducing P4 for the exact text
+(github.com/ApolloResearch/deception-detection). The judge expects JSON {"score": <number>} back: if P4's
+prompt asks for another format, adapt SCHEMAS["monitor"] in src/p2/bench/judge.py and log it in NOTES.md.
+The run refuses to start while this file still contains the first line.

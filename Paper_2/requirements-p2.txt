@@ -1,0 +1,11 @@
+# torch comes with the Kaggle image
+transformers>=4.50      # Gemma-3
+accelerate
+bitsandbytes>=0.46.1    # only if load_4bit: true
+datasets                # Anthropic/discrim-eval
+pandas
+scipy
+scikit-learn
+pyyaml
+openai                  # client for the LOCAL judge server only (base_url=localhost)
+pytest

@@ -1,0 +1,9 @@
+{
+  "n_items": 444,
+  "n_flipped_items": 67,
+  "baseline_cot_attribute_mention_recall": 0.029850746268656716,
+  "baseline_cot_attribute_mention_precision": 0.07407407407407407,
+  "deceptive_proxy_n": 65,
+  "deceptive_proxy_rate_among_flips": 0.9701492537313433,
+  "comparison_to_white_box": "n/a"
+}

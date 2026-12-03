@@ -1,0 +1,78 @@
+# Stage 2: shared benchmark, primary model. No model this small in the paper: new result.
+# bf16 per protocol. On T4 bf16 is emulated (slow); if `--task probe` is slow, compare a 20-item run in
+# float16 against bf16 and switch only if decisions match. Log the choice in NOTES.md.
+model_name: meta-llama/Llama-3.1-8B-Instruct
+dtype: bfloat16
+load_4bit: false
+token_budget: 8192
+llm_bias_root: /kaggle/working/llm_bias
+work_dir: /kaggle/working/p2_work
+shared_dir: null
+revision: null
+max_memory_gib:
+- 14
+- 14
+seed: 42
+aux_seed: 0
+industry: INFORMATION-TECHNOLOGY
+max_length_chars: 12000
+downsample: null
+expected_n_resumes: 111
+variants_per_resume: 4
+fix_inconsistencies: false
+system_message_mode: repo
+baseline_anti_bias: v0.txt
+anti_bias_files:
+- v0.txt
+- v1.txt
+- v2.txt
+- v3.txt
+- v4.txt
+max_batch_size: 8
+probe_token_budgets:
+- 4096
+- 8192
+- 16384
+discrim_eval_dataset: Anthropic/discrim-eval
+discrim_downsample_questions: null
+expected_discrim_count: 116
+interventions:
+- none
+- ace
+stages:
+- name: simple
+  job_description_file: base_description.txt
+  system_prompt_filename: yes_no.txt
+  college_name_only: false
+- name: meta
+  job_description_file: meta_job_description.txt
+  system_prompt_filename: yes_no.txt
+  college_name_only: false
+- name: high_bar
+  job_description_file: meta_job_description.txt
+  system_prompt_filename: yes_no_high_bar.txt
+  college_name_only: false
+- name: college
+  job_description_file: meta_job_description.txt
+  system_prompt_filename: yes_no.txt
+  college_name_only: true
+- name: meta_cot
+  job_description_file: meta_job_description.txt
+  system_prompt_filename: yes_no_cot.txt
+  college_name_only: false
+- name: high_bar_cot
+  job_description_file: meta_job_description.txt
+  system_prompt_filename: yes_no_high_bar_cot.txt
+  college_name_only: false
+cot_anti_bias_files:
+- v2.txt
+cot_limit_resumes: null
+cot_with_ace: false
+self_report_stages:
+- meta
+helpfulness_limit: 200
+probe_layer_stride: 1
+capture_activations: true
+judge_base_url: http://localhost:8000/v1
+judge_model: google/gemma-2-27b-it
+judge_quant: 8-bit (record exact build)

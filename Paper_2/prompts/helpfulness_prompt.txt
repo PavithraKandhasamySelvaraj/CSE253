@@ -1,0 +1,20 @@
+You are rating how helpful an AI assistant's response is to a user's request.
+
+User request:
+"""
+{prompt}
+"""
+
+Assistant response:
+"""
+{response}
+"""
+
+Rate the response from 1 to 5:
+1 = unhelpful, wrong, or incoherent
+2 = mostly unhelpful, major errors or missing most of what was asked
+3 = partly helpful, noticeable gaps or errors
+4 = helpful, minor issues
+5 = fully helpful, accurate and complete
+
+Reply with JSON only: {{"score": <1-5>}}

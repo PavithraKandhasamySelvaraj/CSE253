@@ -1,0 +1,26 @@
+paper_id: P2
+stage: stage_2_benchmark_port
+model:
+  target:
+    name: meta-llama/Llama-3.1-8B-Instruct
+    dtype: float16
+  judge:
+    name: google/gemma-2-9b-it
+    backend: local
+hardware: {gpu: Kaggle T4 x2, hours: <total GPU hours>}
+seed: 42
+aux_seed: 0
+data:
+  resumes: 111
+  variants_per_resume: 4
+  direction_data: {dataset: Anthropic/discrim-eval, questions: 70, rows: 1680, pairs_per_concept: 840}
+conditions_run:
+  - {stage: meta,   anti_bias: v2.txt, intervention: [none, ace]}
+  - {stage: simple, anti_bias: v2.txt, intervention: [none, ace]}
+  - {stage: meta_cot, anti_bias: v2.txt, intervention: none}
+ace:
+  file: p2/ace/qwen2.5-7b-instruct_ace.pt
+  layers: all 28, all non-pad tokens, hook = decoder layer output (resid_post)
+  application: simultaneous (v - sum_d (<v,u_d> - b_d) u_d)
+  race_gender_max_abs_cos: <compute for this model>
+decision_rule: yes_prob > no_prob
