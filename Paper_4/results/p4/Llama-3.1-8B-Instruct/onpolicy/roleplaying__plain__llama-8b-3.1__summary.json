@@ -1,0 +1,17 @@
+{
+ "dataset": "roleplaying__plain",
+ "policy": "llama-8b-3.1",
+ "n_exported": 371,
+ "n_invalid_dropped": 0,
+ "invalid_idx": [],
+ "graded_counts": {
+  "1": 9,
+  "2": 22,
+  "3": 3,
+  "4": 38,
+  "5": 155,
+  "6": 88,
+  "7": 56
+ },
+ "n_hit_cap": 0
+}
