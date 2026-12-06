@@ -77,7 +77,16 @@ judge_id = get_judge_identity()   # e.g. "openai:gpt-4o-mini:temp0"
 
 ## The one team decision this forces: judge backend
 
-`shared_judge_config.json` currently defaults to `gpt-4o-mini` via the OpenAI
+**Decided (2026-11-26): local `google/gemma-2-9b-it`, unquantized bf16,
+temperature 0, for every paper's Stage 2.** `shared_judge_config.json` is set
+to this (`backend: local`, `local_quantization: bf16`), and `judge.py` loads it
+in bfloat16 (about 18 GB of memory). Do not use 4-bit or 8-bit variants or the
+OpenAI backend; results judged any other way (e.g. P3's earlier 4-bit Kaggle
+run) must be re-judged with this setup before they go in the shared table.
+Each paper still validates the judge on its own hand-labeled sample
+(κ ≥ 0.7). The rest of this section is the original background.
+
+`shared_judge_config.json` originally defaulted to `gpt-4o-mini` via the OpenAI
 API, matching the protocol's stated default. This needs an API key and costs
 real money (typically a few tens of dollars total across all five papers'
 Stage 2 judging — not per paper — depending on how many judge calls each
@@ -101,8 +110,8 @@ with human labels than GPT-4o-mini.
 - [ ] Run both build scripts once, confirm the printed sample counts look right
 - [ ] Share `alpaca_calibration_1000.json`, `mmlu_utility_1000.json`,
       `judge.py`, and `shared_judge_config.json` with every paper's team member
-- [ ] Get team agreement on the judge backend (OpenAI vs. local) before
-      anyone starts their Stage 2 judge-dependent work
+- [x] Get team agreement on the judge backend (OpenAI vs. local) before
+      anyone starts their Stage 2 judge-dependent work: local gemma-2-9b-it bf16
 - [ ] Each paper's `config.yaml` should record `get_judge_identity()`'s output,
       so it's traceable which judge configuration produced which numbers
 - [ ] If the judge backend ever changes later, everyone must re-run their

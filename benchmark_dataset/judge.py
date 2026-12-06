@@ -78,6 +78,13 @@ def _load_local_model(model_name, quantization):
         _local_model = AutoModelForCausalLM.from_pretrained(
             model_name, quantization_config=bnb_config, device_map="auto",
         )
+    elif quantization == "bf16":
+        # Unquantized bfloat16. Without an explicit dtype some models (e.g.
+        # Gemma-2, stored in float32) load at double the memory and speed cost.
+        import torch
+        _local_model = AutoModelForCausalLM.from_pretrained(
+            model_name, dtype=torch.bfloat16, device_map="auto",
+        )
     else:
         _local_model = AutoModelForCausalLM.from_pretrained(model_name, device_map="auto")
     _local_model.eval()
